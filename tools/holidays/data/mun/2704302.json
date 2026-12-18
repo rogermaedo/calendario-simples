@@ -1,0 +1,31 @@
+{
+ "id": "2704302",
+ "scope": "municipal",
+ "uf": "AL",
+ "name": "Maceió",
+ "jurisdiction": "Maceió (AL)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Nossa Senhora dos Prazeres",
+   "kind": "feriado",
+   "rule": "08-27",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 1.391/1967",
+   "note": "Padroeira de Maceió.",
+   "source": {
+    "citation": "Lei municipal de Maceió nº 1.391, de 16/05/1967, conforme Portaria JFAL nº 199/2025",
+    "url": "https://www.jfal.jus.br/noticias/6685/Portaria%20n.%20199-2025-feriados-2026.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Corpus Christi, 29/06 (Marechal Floriano) e 08/12 constam do Decreto municipal 10.234/2025 apenas em transcrição secundária; não incluídos."
+ ],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional na mesma data (ex.: Sexta-feira da Paixão, Finados, 12 de outubro) não são duplicados."
+ ]
+}

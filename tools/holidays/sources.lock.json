@@ -1,0 +1,394 @@
+{
+ "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/063f7c027766eab48325744a007a4ab0?OpenDocument": {
+  "sha256": "7cd5984900c77daad9303fdb057b829991fc86a67b02edd28810290acac9e178",
+  "checked": "2026-12-17"
+ },
+ "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/1baf90ca125ff96f8325740a00776600?OpenDocument": {
+  "sha256": "a749220ef87470390643f41f1bf15aca76682229c03513c3869ed605dae31338",
+  "checked": "2026-12-17"
+ },
+ "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/2a28f8e0d1ecdd8e032586b50067bcb7?OpenDocument": {
+  "sha256": "7b1dfd02a5e48433e7b962d50242d8d0f4017cc349d50ebb204010a51fff6ae2",
+  "checked": "2026-12-17"
+ },
+ "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/46837e4d22b01f3503258d2c0048abda?OpenDocument": {
+  "sha256": "2a1c60d0cc3c99e9b7e4e2f68cd23cc81bb881d980b48df6d1f0377e5615c304",
+  "checked": "2026-12-17"
+ },
+ "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/80a541c3a5a9d63183256c7d0057bf25?OpenDocument": {
+  "sha256": "5ba9f746cc2aab50d55367934cbb0f3c6678df4b8d26d05ca0cd38854bfc4266",
+  "checked": "2026-12-17"
+ },
+ "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/8484c8754930dfc983256e77005c674b?OpenDocument": {
+  "sha256": "6f5f26f6aef0d41c29e7a9726172277e243e35be1b5877ee453384aa107f6b41",
+  "checked": "2026-12-17"
+ },
+ "http://leis.alesc.sc.gov.br/html/2022/18531_2022_lei.html": {
+  "sha256": "3cd7acfdd5c632822e8b2d62b11c559fe8f20dcc276758ee52a4b3d3cb437148",
+  "checked": "2026-12-17"
+ },
+ "http://silegis.al.ap.leg.br/proposicaopdf/2CEatualizadaeconsolidadaateEC071comSumario.pdf": {
+  "sha256": "8e026a01a876c5876510449fbabdcabe8337f398736deea8d00555166c4de25b",
+  "checked": "2026-12-17"
+ },
+ "https://agencia.macapa.ap.gov.br/wp-json/wp/v2/posts?slug=confira-o-que-abre-e-fecha-na-prefeitura-de-macapa-no-feriado-de-corpus-christi&_fields=date,link,content": {
+  "sha256": "3b8d02ccf8cdd19433d5b29a9c06b64520739b1f26739e9146b75efffed412d1",
+  "checked": "2026-12-17"
+ },
+ "https://agencia.macapa.ap.gov.br/wp-json/wp/v2/posts?slug=prefeitura-decreta-feriado-de-nossa-senhora-da-conceicao-nesta-segunda-feira-8-veja-como-funcionara-o-atendimento-publico&_fields=date,link,content": {
+  "sha256": "5fbdba39d588d5d62810301b26611cb3af5a5d991c3a009f46b51b0a647dce1e",
+  "checked": "2026-12-17"
+ },
+ "https://agenciadenoticias.ms.gov.br/wp-content/uploads/2025/11/Lista-feriados.pdf": {
+  "sha256": "5736ef67a839d00e8d06dc959fe552a2aa5ae74f500b54fef765baf81e9cded2",
+  "checked": "2026-12-17"
+ },
+ "https://al.to.leg.br/arquivo/15724": {
+  "sha256": "c61393bcfc43a12ea0b49daa6dcde52f646853fc4fe542acf96bad8e3eac090d",
+  "checked": "2026-12-17"
+ },
+ "https://al.to.leg.br/arquivo/6358": {
+  "sha256": "a1ce8dbb69dee62cb0864f6609c616ae6912bb4609bc9fda71c6ca096812dd23",
+  "checked": "2026-12-17"
+ },
+ "https://al.to.leg.br/arquivo/6883": {
+  "sha256": "0e7e5e874ea82043823997345c03537a9b64a91f4c0e1b0cc71bf967428fbaff",
+  "checked": "2026-12-17"
+ },
+ "https://al.to.leg.br/arquivo/71668": {
+  "sha256": "785ddf1f4f2c8f5a8ccb40e9294458a368136a041289bc18e7411cc6067f1673",
+  "checked": "2026-12-17"
+ },
+ "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/5382": {
+  "sha256": "56b05f3bab2cc2f5f1e99e7737eefee38b55a3d5319e38af641d1e50fb70d734",
+  "checked": "2026-12-17"
+ },
+ "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/5497": {
+  "sha256": "3d9e0784ed113c8de3d2aa0e9f3c0caa0d2adfe60858814794c011eba37bb65d",
+  "checked": "2026-12-17"
+ },
+ "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/7141": {
+  "sha256": "ea382d7e0120a4230b2dd039983247b9df333acb10997a23e0b52e7414f956dd",
+  "checked": "2026-12-17"
+ },
+ "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/7592": {
+  "sha256": "69ee7acb0af339ad20229c042331e76ad09546b7098487d8d6069665c2dd1f2b",
+  "checked": "2026-12-17"
+ },
+ "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/7943": {
+  "sha256": "e106707bd29070be961210b7c5cf0036ffe5cecaf35c3763d424ebcb257d1c00",
+  "checked": "2026-12-17"
+ },
+ "https://auniao.pb.gov.br/servicos/doe/2015/dezembro/diario-oficial-17-12-2015.pdf": {
+  "sha256": "88fe5e938e0893041932d42296009c33bf7ed3e55347cc5b2854bc3f3c5eef0a",
+  "checked": "2026-12-17"
+ },
+ "https://bancodeleis.alepa.pa.gov.br/arquivos/lei5999_1996_93239.pdf": {
+  "sha256": "8a29c8bdbd269d934b716f776ba5dfbc3b221b2dcfa91257d6e495011fe4ce74",
+  "checked": "2026-12-17"
+ },
+ "https://camarasempapel.cmv.es.gov.br/Arquivo/Documents/legislacao/html/L17321967.html": {
+  "sha256": "8966c5bb7d65d9d14b9138fe93630888d0734067ea43b7d48846423e98ff319a",
+  "checked": "2026-12-17"
+ },
+ "https://cdn-belem.n2gov.com.br/uploads/1011.pdf": {
+  "sha256": "1400401cf71743622bef0f0fcd28ddc9f67b875d400061d5c7310d1bc35df64b",
+  "checked": "2026-12-17"
+ },
+ "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/51246": {
+  "sha256": "c4c426e922c20b670a7fc88a703c3156dcd12eda69295256fccc97b825a8fd69",
+  "checked": "2026-12-17"
+ },
+ "https://elegis.al.ap.leg.br/portal/legislacao/1029": {
+  "sha256": "9aa10faace580a0f827f6acdbbbf62df5fa00ab92b396b86be61a78b90d38a26",
+  "checked": "2026-12-17"
+ },
+ "https://elegis.al.ap.leg.br/portal/legislacao/649": {
+  "sha256": "3ff500e1516ffafdc5a8055c395ff93ec6db2405607439e7dfe8e7f07a91fda7",
+  "checked": "2026-12-17"
+ },
+ "https://elegis.al.ap.leg.br/portal/proposicao/45277/texto-integral": {
+  "sha256": "4a290a63e78fd076fbd0448286414cdb18a308b7704c6a5853d3645d286bb533",
+  "checked": "2026-12-17"
+ },
+ "https://estado.rs.gov.br/upload/arquivos/decreto-55744-28jan2021.pdf": {
+  "sha256": "ac29d0a83ae9ece31fb0d1762a31801f636c7d47802e5f4c42daa158e0a420b4",
+  "checked": "2026-12-17"
+ },
+ "https://gazetamunicipal.cuiaba.mt.gov.br/api/editions/viewPdf/11540": {
+  "sha256": "da2af297496ac4a6fe57af0109bafa9daa15b00ef0b1a5a196086a62641a12a3",
+  "checked": "2026-12-17"
+ },
+ "https://legis.alepe.pe.gov.br/texto.aspx?id=34393": {
+  "sha256": "9eca82522598b382f9d6f1887b4dd44d4356bbf64601d12adbe6f639bb53f296",
+  "checked": "2026-12-17"
+ },
+ "https://legis.alepe.pe.gov.br/texto.aspx?id=3767": {
+  "sha256": "4e3ac9569a8ed64f257c23c6a7d484d50837c3226c35542eb25e2db7eff631c8",
+  "checked": "2026-12-17"
+ },
+ "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0002888483-ALPDF%2F2020": {
+  "sha256": "9daf7a3394e7e0bcd98e0a1d7862eb4ac36e05af8e00970aceff2633a972f5e8",
+  "checked": "2026-12-17"
+ },
+ "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0004413717-ALPDF%2F2021": {
+  "sha256": "eff6fb958124a0712a0a5c19ed3664769a731c87043e4547e4567e3099f1fa2b",
+  "checked": "2026-12-17"
+ },
+ "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0006641745-ALPDF%2F2021": {
+  "sha256": "043f403d5dc2e5ef9967757cd2d01245fcea2088fe28e41ed3fda0305e124d4c",
+  "checked": "2026-12-17"
+ },
+ "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0012165266-ALPDF%2F2022": {
+  "sha256": "3d8be58fdb40da67543f890e07ddc545ddd459524a905655ac4b7c1350470e70",
+  "checked": "2026-12-17"
+ },
+ "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0016284038-ALPDF%2F2023": {
+  "sha256": "eb06e3f533afcfa21999e8e0a44f56ff959472f11cac196a42d00d091dc5e2a3",
+  "checked": "2026-12-17"
+ },
+ "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0021274305-ALPDF%2F2024": {
+  "sha256": "8a24041bfff11d78fc986a4be54cffaf7423b8592d9988ebc3c801a750682931",
+  "checked": "2026-12-17"
+ },
+ "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0026440285-ALPDF%2F2025": {
+  "sha256": "9dbb93125f302ab991359a8f570c2914461b01602fdac4415398075d7d187d13",
+  "checked": "2026-12-17"
+ },
+ "https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/100979/pdf": {
+  "sha256": "81dacd4b019e5a5f41c78307dc0ed57f47f9f50b6b7f9c9a635ad0ba0ef451c6",
+  "checked": "2026-12-17"
+ },
+ "https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/105599/pdf": {
+  "sha256": "1e18546ad71733904fd65e5984dec667f251e202a129007c53c0ea0d9569fd60",
+  "checked": "2026-12-17"
+ },
+ "https://legislativo.palmas.to.gov.br/media/leis/LEI%20ORDINARIA%20N%C2%BA%20577%20de%2002-04-1996%2013-18-58.pdf": {
+  "sha256": "0d9d69ed28078cf93d82c85e3629a495634f4cb4bd62d2885ad7b743c4b2458f",
+  "checked": "2026-12-17"
+ },
+ "https://legislativo.palmas.to.gov.br/media/leis/decreto-2.993-2026-09-28-29-9-2026-16-14-9.pdf": {
+  "sha256": "a2dae0486cd698103ec87fbb7666d9112ad4b5bd79b370fedfd56053cf1530ec",
+  "checked": "2026-12-17"
+ },
+ "https://mid.curitiba.pr.gov.br/2024/00429306.pdf": {
+  "sha256": "a28d96dd7857538cd61c10763c92c37d7ff0897d812cbb2a8a7ba510822ba457",
+  "checked": "2026-12-17"
+ },
+ "https://novogerenciador.tjma.jus.br/storage/portalweb/medida_provisoria_313_08_05_2020_26052020_1240.pdf": {
+  "sha256": "921caead94a345273d1c53ae11fa6ab3b3cbe20b58efc11657cb991eb9151719",
+  "checked": "2026-12-17"
+ },
+ "https://portal.tjce.jus.br/uploads/2022/09/Constituicao_do_Estado_do_Ceara_Atualizada_ate_emenda_94_de_17_de_dezembro_de_2018.pdf": {
+  "sha256": "eb78f5c4ae65b45903fd3cab788bd3ccc1b43bc641abcd0b167fde194fbaf2f6",
+  "checked": "2026-12-17"
+ },
+ "https://portal.tjpe.jus.br/web/portal/servicos/consulta/feriados/feriados-oficiais-nas-comarca-de-pernambuco": {
+  "sha256": "fa6a0e94086bb21104fec6211f61bad65ccd4ec33cf647748e7c6f933d1cfbb6",
+  "checked": "2026-12-17"
+ },
+ "https://portal.trt3.jus.br/internet/institucional/calendario/downloads/ra-trt3_setpoe-167_2023-orig.pdf": {
+  "sha256": "729f0e9881788cfdd808d59cfef7d25a407e1da9977a1aecd3bd8b9ee3da6506",
+  "checked": "2026-12-17"
+ },
+ "https://prefeitura.poa.br/gcs/noticias/aniversario-de-porto-alegre-nao-e-feriado-municipal": {
+  "sha256": "b86c1b8a2d58bbcaba7c7705ba2e68c897e883ed558c060627b390f863fdaae0",
+  "checked": "2026-12-17"
+ },
+ "https://saopaulo.sp.leg.br/iah/fulltext/leis/L14485.pdf": {
+  "sha256": "9e38198f94857f623bb0e29bf71234acd8ee8b1601ec8abb1178ff8f15188ae3",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1964/14/14_texto_integral.pdf": {
+  "sha256": "6f0e753000177b5401856283ddd52e8fd6d2b1b558133832b3ea48bf9ed70ff8",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2010/2873/2873_texto_integral.pdf": {
+  "sha256": "fb133612528dd84023abce863bad13ae67070a319de06e0ae7e748bebe42f806",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2001/3003/3003_texto_integral.pdf": {
+  "sha256": "51f15f65ad3c046001e30d179fa8b231541fa2313cb47eed30f1c8f4ba96a69f",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/4958/4958_texto_integral.pdf": {
+  "sha256": "398a8909c51cd02c04c0443d81fc179c573dd9f31de5bd9fcad0f7bf5e73f752",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.al.rr.leg.br/media/sapl/public/normajuridica/1991/3912/constituicao_estadual_do_estado_de_roraima.pdf": {
+  "sha256": "85a4ec5923c0229c5bc3fc6f037d95f0c7813b3d067f80569a7bf3924bded40d",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.boavista.rr.leg.br/media/./sapl/public/normajuridica/2016/318/318_texto_integral.pdf": {
+  "sha256": "10f7496cb915d9117a294163ece35c200279e7882544dd2c8aca4aab7b46b464",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/1984/916/lei_no_104_de_03_de_setembro_de_1984.pdf": {
+  "sha256": "3b679b216ba105ce8c3d50ad55b33e64cd082d219b610088cff417d6a31be49d",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/1990/1069/lei_no_227_de_06_de_julho_de_1990.pdf": {
+  "sha256": "2cfe19740b01717762a3550e6140a915a9307bea4f4303edb71be0c1ef13c9ed",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/1998/3871/lei_n_448_de_11_nov_1998.pdf": {
+  "sha256": "a6a60f18f8e1be14e1e416dccbb738e87013e6e8639324dadd5905890630baee",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/1999/3932/lei_n_496_de_05_out_1999.pdf": {
+  "sha256": "8e3bd656e4659af0e6b2daac9911b0fe0afe9f107ce0a7cbbcf67697019c3844",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2005/6591/loman_atualizada_ate_emenda_122_19a_leg.pdf": {
+  "sha256": "ba70c1fcfb5f81d5fbd02eb3047dac5f2329e2acb94cfb07b5e66bac996979dd",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2006/4308/lei_n_970_de_11_mai_2006.pdf": {
+  "sha256": "5b27cd06ab233e8ff29343e7092ba23912451e25187152ae7290c2a73df623da",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2003/3331/3331_texto_integral.pdf": {
+  "sha256": "c08495cfd4eefa7c7dba07bc30954bcb48f8f9c1d6a103f4eacb46b65bb4a142",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2020/12958/lei_no_11005.pdf": {
+  "sha256": "1b734e68e14df1f331778d617117da2678efbabb55740132684c37adae3ac4ca",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14390/lei_no_11.649_de_08_de_abril_de_2026_-_rfpl_0185-2026.pdf": {
+  "sha256": "7ffd404341a279c2499f271e5a410ab0a5665e9ba0b24865a22fb5cefbb5150a",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.joaopessoa.pb.leg.br/norma/pesquisar?numero=8805&ano=1999": {
+  "sha256": "afb39f15dc4f6986b0e804df0f3f9d0b0364f25a31b2331eddc0f2c1a0721686",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1967/3397/lei01617-67.pdf": {
+  "sha256": "1dda9790fac5d92234ba5cfa373956b5ab7efb212f7919116ae867d8ec578bfc",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8503/lei06458-14.pdf": {
+  "sha256": "050fe9e255760771a86ceda113bee32df9e318a2fc98b3c3d6b1318226002e4c",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/1980/4274/lei_190_14-10-1980.pdf": {
+  "sha256": "132f9460123c0e25fcc034c55cc25ef8320631bc514d5564856e8d07f6998aee",
+  "checked": "2026-12-17"
+ },
+ "https://sapl.riobranco.ac.leg.br/media/sapl/public/normajuridica/2006/106/1609.pdf": {
+  "sha256": "b0e76a8258df1d50ba5bd0eb67aeac1790c8cb170c5b7728e444c4cc200c3772",
+  "checked": "2026-12-17"
+ },
+ "https://sistemas.belem.pa.gov.br/leisedecretos-api/lei/1509": {
+  "sha256": "d8938ff5e008eb491cfa0bd35811e933974ccb28b22a03511a3943df3922783b",
+  "checked": "2026-12-17"
+ },
+ "https://trf1.jus.br/sjap/conteudo/SEI_22055239_Portaria_SJAP_Diref_2.pdf": {
+  "sha256": "d12ec73c8759de62033965e745523630251b7f6b0cb4ddc84fc18533f451c35c",
+  "checked": "2026-12-17"
+ },
+ "https://trf1.jus.br/sjma/conteudo/files/SEI_17059481_Portaria_Presi_952.pdf": {
+  "sha256": "fea566bea558be18f2f14d5196b0215ecd55ff1788bf1f647018f67038fae9bb",
+  "checked": "2026-12-17"
+ },
+ "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/compilacao-lei-9497-05.03.1997.html": {
+  "sha256": "3b0b84767d8543f41d32ea9e95b304d7dd9631d199afafb615268bf93b80e071",
+  "checked": "2026-12-17"
+ },
+ "https://www.al.sp.gov.br/repositorio/legislacao/lei/2023/lei-17746-12.09.2023.html": {
+  "sha256": "e973b4c3c1e6cddb3ac5b58d71729546d10fa5190593b40f6cda9f650cd48786",
+  "checked": "2026-12-17"
+ },
+ "https://www.almg.gov.br/legislacao-mineira/texto/CON/1989/1989/?cons=1": {
+  "sha256": "bdcd5bdd0442d4953a6e91f298db6fe01b199680738929473fbe363504210e2d",
+  "checked": "2026-12-17"
+ },
+ "https://www.camarapoa.rs.gov.br/draco/processos/136951/Lei_13591_-_Promulgada.pdf": {
+  "sha256": "2cb2aea8787bb4cc6f37f80f851f8dfe39a4f9f89299ba660c1caef97e24b026",
+  "checked": "2026-12-17"
+ },
+ "https://www.campogrande.ms.gov.br/cgnoticias/noticia/no-dia-do-padroeiro-missa-campal-reune-5-mil-fieis-na-praca-do-radio/": {
+  "sha256": "8dc08b3e16b3c0cb7520fcdae24b45b7934950b02caa841d1da262b3b5966d75",
+  "checked": "2026-12-17"
+ },
+ "https://www.campogrande.ms.gov.br/principais-festividades/": {
+  "sha256": "0ef0d3503df1b9fbd973be7ffbfab13b36258012aaf5ba4157d85cf930270411",
+  "checked": "2026-12-17"
+ },
+ "https://www.emdagro.se.gov.br/wp-content/uploads/2020/05/Constitui%C3%A7%C3%A3o-do-Estado-de-Sergipe-atualizada-at%C3%A9-2019.pdf": {
+  "sha256": "a552e13de0bcc1e485d348cc1a4a1f88c69c4cf18bdbfd07c53349ebc03ae097",
+  "checked": "2026-12-17"
+ },
+ "https://www.goiania.go.gov.br/Download/legislacao/diariooficial/2022/do_20220614_000007819.pdf": {
+  "sha256": "3f6d6e5824e83280e7666ed0e544af05dbe0b9d636237e348589669843de9da7",
+  "checked": "2026-12-17"
+ },
+ "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/1991/lo_19910619_000006968.html": {
+  "sha256": "113a7a2e61588478047974dd9aeda2b5d31907c9ffbeaaf3af47d46b95e996d8",
+  "checked": "2026-12-17"
+ },
+ "https://www.jfal.jus.br/noticias/6685/Portaria%20n.%20199-2025-feriados-2026.pdf": {
+  "sha256": "33b5a68323a09b28dec154263a1720f37561fd135b18f4bd90584d63f04a35d7",
+  "checked": "2026-12-17"
+ },
+ "https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=12494&indice=1&totalRegistros=1": {
+  "sha256": "c1bf1eace7bd23f71b8e22ba060223256fd4d7ff27b1c1b002aefd6958fcd5b2",
+  "checked": "2026-12-17"
+ },
+ "https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=134573&indice=1&totalRegistros=1": {
+  "sha256": "ce83db3b459cee7323f55963513d722438b4f21a1dca19b8673eb50781706f7c",
+  "checked": "2026-12-17"
+ },
+ "https://www.mpf.mp.br/o-mpf/unidades/pr-ma/noticias/portaria-prma-ndeg-04-de-15-de-janeiro-de-2026-1-1.pdf": {
+  "sha256": "d4b6b66b6843adfaada18c0dec01bccc90d46b46d761156321b7ba8e750589bc",
+  "checked": "2026-12-17"
+ },
+ "https://www.pmf.sc.gov.br/noticias/index.php?pagina=notpagina&noti=24726": {
+  "sha256": "b726dc29126b63ebadeb7ab6e289f11d5ec74bf52e19b3078131aacfa320b8b0",
+  "checked": "2026-12-17"
+ },
+ "https://www.rio.rj.gov.br/dlstatic/10112/4946719/4126916/Lei_Organica_MRJ_comaltdo205.pdf": {
+  "sha256": "3d6eb0b76a70f3ac668ead040473fcf1c5bd3010e069c83702c3b914f47832a1",
+  "checked": "2026-12-17"
+ },
+ "https://www.saude.mt.gov.br/storage/old/files/631-[30890-221223-SES-MT].pdf": {
+  "sha256": "64425d3a49ce4a58076c7b5c0cf171220a411e0b4ff07c8646df3893fa5d3fd2",
+  "checked": "2026-12-17"
+ },
+ "https://www.sinj.df.gov.br/sinj/Norma/18459/Lei_72_1989.html": {
+  "sha256": "f8a6b65333bcc759afb412a6ffc13d7b7350bb1f91f8e6181dc2d005a17b6bb4",
+  "checked": "2026-12-17"
+ },
+ "https://www.sinj.df.gov.br/sinj/Norma/48922/Lei_963_1995.html": {
+  "sha256": "6359736657610ef9005600d022b9eeea174c4c8ac59e481750d300bf6a0a8bc1",
+  "checked": "2026-12-17"
+ },
+ "https://www.sinj.df.gov.br/sinj/Norma/dd13897d3d894936940fbd58e2161541/Decreto_48117_30_12_2025.html": {
+  "sha256": "b3c568f22232224494d5917587fe4a055b472f0786e4b1c80f16675df39135db",
+  "checked": "2026-12-17"
+ },
+ "https://www.tjam.jus.br/images/2026/CalendarioJudicial2026_alterado.pdf": {
+  "sha256": "99efe1331cc09a29592f123346c3f3149775b0666143807910b5b12f1f8eee15",
+  "checked": "2026-12-17"
+ },
+ "https://www.tjba.jus.br/portal/wp-content/uploads/2024/12/decreto-judiciario-n.-951-2024.pdf": {
+  "sha256": "622b02bc4197a5a8e1c60245f7342950950c861b5158d4132a869ba9940c4533",
+  "checked": "2026-12-17"
+ },
+ "https://www.tjba.jus.br/primeiravice/wp-content/uploads/2018/02/constituicaoestadualbahia.pdf": {
+  "sha256": "40b8c39634cec4863582cd71c84a8d3c3f46b5eb8742e3d9c4e42071d1e8550d",
+  "checked": "2026-12-17"
+ },
+ "https://www.tjma.jus.br/midia/portal/noticia/519639/tjma-divulga-os-feriados-forenses-de-2026": {
+  "sha256": "03da158a4b8140ab45b16f05a6c56e7258c36c2b614f6ccd7429a1ce663fd03d",
+  "checked": "2026-12-17"
+ },
+ "https://www.tjsc.jus.br/documents/10181/11662/Feriados+locais/c816f00c-66e6-4a40-0c5c-3e4b61a7be41": {
+  "sha256": "77f7fd3348309f1a647ca0fc44a6e2845cdb23b799cd5b1740b3c2902814b7fa",
+  "checked": "2026-12-17"
+ },
+ "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI110102019.html": {
+  "sha256": "8104563742bd1c59bacbe4af84cd66999d39877e37bb7332d4ff9195c5653cf4",
+  "checked": "2026-12-17"
+ }
+}

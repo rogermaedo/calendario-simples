@@ -1,0 +1,59 @@
+{
+ "id": "2507507",
+ "scope": "municipal",
+ "uf": "PB",
+ "name": "João Pessoa",
+ "jurisdiction": "João Pessoa (PB)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "São João",
+   "kind": "feriado",
+   "rule": "06-24",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 8.805/1999",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de João Pessoa nº 8.805, de 23/06/1999 (altera a Lei nº 796/1967)",
+    "url": "https://sapl.joaopessoa.pb.leg.br/norma/pesquisar?numero=8805&ano=1999",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora das Neves",
+   "kind": "feriado",
+   "rule": "08-05",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 8.805/1999",
+   "note": "Padroeira de João Pessoa.",
+   "source": {
+    "citation": "Lei municipal de João Pessoa nº 8.805/1999 (altera a Lei nº 796/1967)",
+    "url": "https://sapl.joaopessoa.pb.leg.br/norma/pesquisar?numero=8805&ano=1999",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Conceição",
+   "kind": "feriado",
+   "rule": "12-08",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 8.805/1999",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de João Pessoa nº 8.805/1999 (altera a Lei nº 796/1967)",
+    "url": "https://sapl.joaopessoa.pb.leg.br/norma/pesquisar?numero=8805&ano=1999",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional na mesma data (ex.: Sexta-feira da Paixão, Finados, 12 de outubro) não são duplicados."
+ ]
+}

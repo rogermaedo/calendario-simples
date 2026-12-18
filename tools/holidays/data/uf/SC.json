@@ -1,0 +1,30 @@
+{
+ "id": "SC",
+ "scope": "estadual",
+ "uf": "SC",
+ "name": "Santa Catarina",
+ "jurisdiction": "Santa Catarina (SC)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Dia de Santa Catarina (Data Magna)",
+   "kind": "feriado",
+   "rule": "08-11>7",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 10.306/1996 (red. Leis nº 12.906/2004 e 13.408/2005); Lei nº 18.531/2022",
+   "note": "Data-base 11 de agosto; quando cai em dia útil, o feriado é transferido para o domingo seguinte.",
+   "source": {
+    "citation": "Lei SC nº 10.306/1996, com redação das Leis nº 12.906/2004 e nº 13.408/2005; consolidada no Anexo Único da Lei nº 18.531, de 05/12/2022",
+    "url": "http://leis.alesc.sc.gov.br/html/2022/18531_2022_lei.html",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Dia de Santa Catarina de Alexandria (25/11): a lei consolidada menciona 'feriado' transferido para domingo, mas os decretos anuais não o tratam como feriado e o PL 0023/2026 propõe instituí-lo; não incluído.",
+  "Regra quando 11/08 cai em sábado: lei fala em 'dia útil'; o Decreto 1.460/2018 (visto em fonte secundária) transferiu para o domingo. O app usa o primeiro domingo em ou após 11/08."
+ ],
+ "notes": []
+}

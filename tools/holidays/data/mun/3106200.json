@@ -1,0 +1,59 @@
+{
+ "id": "3106200",
+ "scope": "municipal",
+ "uf": "MG",
+ "name": "Belo Horizonte",
+ "jurisdiction": "Belo Horizonte (MG)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 11.397/2022, Anexo V",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Belo Horizonte nº 11.397, de 30/08/2022, art. 2º e Anexo V (antes, Lei nº 1.327/1967)",
+    "url": "https://portal.trt3.jus.br/internet/institucional/calendario/downloads/ra-trt3_setpoe-167_2023-orig.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Assunção de Nossa Senhora",
+   "kind": "feriado",
+   "rule": "08-15",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 11.397/2022, Anexo V",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Belo Horizonte nº 11.397, de 30/08/2022, art. 2º e Anexo V (antes, Lei nº 1.327/1967)",
+    "url": "https://portal.trt3.jus.br/internet/institucional/calendario/downloads/ra-trt3_setpoe-167_2023-orig.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Imaculada Conceição",
+   "kind": "feriado",
+   "rule": "12-08",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 11.397/2022, Anexo V",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Belo Horizonte nº 11.397, de 30/08/2022, art. 2º e Anexo V (antes, Lei nº 1.327/1967)",
+    "url": "https://portal.trt3.jus.br/internet/institucional/calendario/downloads/ra-trt3_setpoe-167_2023-orig.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional (ou estadual) na mesma data não são duplicados."
+ ]
+}

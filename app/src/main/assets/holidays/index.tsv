@@ -1,0 +1,55 @@
+# Calendário Simples — gerado por tools/holidays/holidays.py a partir de tools/holidays/data. Não editar.
+# S<TAB>UF<TAB>Nome<TAB>status | M<TAB>UF<TAB>IBGE<TAB>Município
+S	AC	Acre	data
+S	AL	Alagoas	data
+S	AP	Amapá	data
+S	AM	Amazonas	data
+S	BA	Bahia	data
+S	CE	Ceará	data
+S	DF	Distrito Federal	data
+S	ES	Espírito Santo	data
+S	GO	Goiás	data
+S	MA	Maranhão	data
+S	MT	Mato Grosso	data
+S	MS	Mato Grosso do Sul	data
+S	MG	Minas Gerais	data
+S	PR	Paraná	data
+S	PB	Paraíba	data
+S	PA	Pará	data
+S	PE	Pernambuco	data
+S	PI	Piauí	data
+S	RN	Rio Grande do Norte	data
+S	RS	Rio Grande do Sul	data
+S	RJ	Rio de Janeiro	data
+S	RO	Rondônia	data
+S	RR	Roraima	data
+S	SC	Santa Catarina	data
+S	SE	Sergipe	data
+S	SP	São Paulo	data
+S	TO	Tocantins	data
+M	AC	1200401	Rio Branco
+M	AL	2704302	Maceió
+M	AM	1302603	Manaus
+M	AP	1600303	Macapá
+M	BA	2927408	Salvador
+M	CE	2304400	Fortaleza
+M	ES	3205309	Vitória
+M	GO	5208707	Goiânia
+M	MA	2111300	São Luís
+M	MG	3106200	Belo Horizonte
+M	MS	5002704	Campo Grande
+M	MT	5103403	Cuiabá
+M	PA	1501402	Belém
+M	PB	2507507	João Pessoa
+M	PE	2611606	Recife
+M	PI	2211001	Teresina
+M	PR	4106902	Curitiba
+M	RJ	3304557	Rio de Janeiro
+M	RN	2408102	Natal
+M	RO	1100205	Porto Velho
+M	RR	1400100	Boa Vista
+M	RS	4314902	Porto Alegre
+M	SC	4205407	Florianópolis
+M	SE	2800308	Aracaju
+M	SP	3550308	São Paulo
+M	TO	1721000	Palmas

@@ -1,0 +1,51 @@
+# Build, lint e testes. Não publica nada: a publicação na Play Store é sempre manual (ver docs/PUBLICACAO.md).
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  holidays:
+    name: Dados de feriados
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validar dados
+        run: python tools/holidays/holidays.py validate
+      - name: Assets embarcados iguais aos dados revisados
+        run: python tools/holidays/holidays.py build --check
+      - name: HOLIDAY_DATA_SOURCES.md igual aos dados revisados
+        run: python tools/holidays/holidays.py docs --check
+      - name: Testes da ferramenta
+        run: python -m unittest discover -s tools/holidays/tests -v
+
+  android:
+    name: Build, lint e testes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: zulu
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build, lint, testes unitários e verificação do manifesto
+        # Sem keystore no CI: o release é assinado com a chave de debug apenas para verificação.
+        run: bash ./gradlew --no-daemon :app:check :app:assembleRelease :app:bundleRelease
+      - name: Tamanhos
+        run: ls -l app/build/outputs/apk/release/*.apk app/build/outputs/bundle/release/*.aab
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: relatorios
+          path: |
+            app/build/reports/
+            app/build/test-results/
+          retention-days: 14

@@ -1,0 +1,61 @@
+{
+ "id": "2611606",
+ "scope": "municipal",
+ "uf": "PE",
+ "name": "Recife",
+ "jurisdiction": "Recife (PE)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "São João",
+   "kind": "feriado",
+   "rule": "06-24",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal",
+   "note": null,
+   "source": {
+    "citation": "Lista oficial de feriados das comarcas do TJPE (atualizada em 14/01/2026)",
+    "url": "https://portal.tjpe.jus.br/web/portal/servicos/consulta/feriados/feriados-oficiais-nas-comarca-de-pernambuco",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora do Carmo",
+   "kind": "feriado",
+   "rule": "07-16",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal",
+   "note": "Padroeira do Recife.",
+   "source": {
+    "citation": "Lista oficial de feriados das comarcas do TJPE; calendário forense 2026",
+    "url": "https://portal.tjpe.jus.br/web/portal/servicos/consulta/feriados/feriados-oficiais-nas-comarca-de-pernambuco",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Conceição",
+   "kind": "feriado",
+   "rule": "12-08",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal",
+   "note": null,
+   "source": {
+    "citation": "Lista oficial de feriados das comarcas do TJPE",
+    "url": "https://portal.tjpe.jus.br/web/portal/servicos/consulta/feriados/feriados-oficiais-nas-comarca-de-pernambuco",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Número da lei municipal (citada como Lei nº 9.777/1967) não confirmado no texto."
+ ],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional na mesma data (ex.: Sexta-feira da Paixão, Finados, 12 de outubro) não são duplicados."
+ ]
+}

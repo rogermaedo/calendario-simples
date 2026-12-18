@@ -1,0 +1,102 @@
+{
+ "id": "TO",
+ "scope": "estadual",
+ "uf": "TO",
+ "name": "Tocantins",
+ "jurisdiction": "Tocantins (TO)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Autonomia do Tocantins (feriado até 2008)",
+   "kind": "feriado",
+   "rule": "03-18",
+   "from": 1998,
+   "to": 2008,
+   "law": "Lei estadual nº 960/1998",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual TO nº 960, de 17/03/1998; deixou de ser feriado pela Lei nº 2.013/2009",
+    "url": "https://al.to.leg.br/arquivo/15724",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Senhor do Bonfim",
+   "kind": "feriado",
+   "rule": "08-15",
+   "from": 2025,
+   "to": null,
+   "law": "Lei estadual nº 4.509/2024",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual TO nº 4.509, de 25/09/2024",
+    "url": "https://al.to.leg.br/arquivo/71668",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Natividade",
+   "kind": "feriado",
+   "rule": "09-08",
+   "from": 1994,
+   "to": null,
+   "law": "Lei estadual nº 627/1993",
+   "note": "Padroeira do Estado.",
+   "source": {
+    "citation": "Lei estadual TO nº 627, de 28/12/1993",
+    "url": "https://al.to.leg.br/arquivo/6883",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Criação do Estado do Tocantins",
+   "kind": "feriado",
+   "rule": "10-05",
+   "from": 1989,
+   "to": 2025,
+   "law": "Lei estadual nº 098/1989",
+   "note": "Data magna do Estado.",
+   "source": {
+    "citation": "Lei estadual TO nº 098, de 17/11/1989",
+    "url": "https://al.to.leg.br/arquivo/6358",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Criação do Estado do Tocantins (transferido)",
+   "kind": "feriado",
+   "rule": "2026-10-09",
+   "from": null,
+   "to": null,
+   "law": "Decreto estadual nº 7.238/2026",
+   "note": "Feriado de 05/10/2026 transferido para 09/10/2026.",
+   "source": {
+    "citation": "Decreto estadual TO nº 7.238/2026 (Lei nº 1.088/1999), citado no Decreto municipal de Palmas nº 2.993/2026",
+    "url": "https://legislativo.palmas.to.gov.br/media/leis/decreto-2.993-2026-09-28-29-9-2026-16-14-9.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Criação do Estado do Tocantins",
+   "kind": "feriado",
+   "rule": "10-05",
+   "from": 2027,
+   "to": null,
+   "law": "Lei estadual nº 098/1989",
+   "note": "Data magna do Estado.",
+   "source": {
+    "citation": "Lei estadual TO nº 098, de 17/11/1989",
+    "url": "https://al.to.leg.br/arquivo/6358",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

@@ -1,0 +1,27 @@
+{
+ "id": "RN",
+ "scope": "estadual",
+ "uf": "RN",
+ "name": "Rio Grande do Norte",
+ "jurisdiction": "Rio Grande do Norte (RN)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Mártires de Cunhaú e Uruaçu",
+   "kind": "feriado",
+   "rule": "10-03",
+   "from": 2007,
+   "to": null,
+   "law": "Lei estadual nº 8.913/2006",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual RN nº 8.913, de 06/12/2006, art. 1º; Portaria Conjunta TJRN nº 66/2023",
+    "url": "https://atos.tjrn.jus.br/files/original14120020240111659ff730308e7.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

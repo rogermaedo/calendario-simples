@@ -1,0 +1,92 @@
+{
+ "id": "GO",
+ "scope": "estadual",
+ "uf": "GO",
+ "name": "Goiás",
+ "jurisdiction": "Goiás (GO)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Terça-feira de Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "E-47",
+   "from": null,
+   "to": 2020,
+   "law": "Lei estadual nº 20.756/2020, art. 269",
+   "note": "Sem expediente nas repartições estaduais (Estatuto do Servidor); não é feriado civil geral.",
+   "source": {
+    "citation": "Lei estadual GO nº 20.756, de 28/01/2020, art. 269, caput (antes, Lei nº 10.460/1988, art. 346)",
+    "url": "https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/100979/pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Terça-feira de Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "E-47",
+   "from": 2022,
+   "to": null,
+   "law": "Lei estadual nº 20.756/2020, art. 269",
+   "note": "Sem expediente nas repartições estaduais (Estatuto do Servidor); não é feriado civil geral.",
+   "source": {
+    "citation": "Lei estadual GO nº 20.756/2020, art. 269, caput; suspenso em 2021 pela Lei nº 20.967/2021",
+    "url": "https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/100979/pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Fundação da Cidade de Goiás",
+   "kind": "ponto_facultativo",
+   "rule": "07-26",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 20.756/2020, art. 269, II, a",
+   "note": "Sem expediente nas repartições estaduais (Estatuto do Servidor); não é feriado civil geral. Pode ser transferido por decreto (em 2026, para 20/07).",
+   "source": {
+    "citation": "Lei estadual GO nº 20.756/2020, art. 269, II, 'a' e § 1º",
+    "url": "https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/100979/pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Pedra fundamental de Goiânia",
+   "kind": "ponto_facultativo",
+   "rule": "10-24",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 20.756/2020, art. 269, II, b",
+   "note": "Sem expediente nas repartições estaduais (Estatuto do Servidor); não é feriado civil geral.",
+   "source": {
+    "citation": "Lei estadual GO nº 20.756/2020, art. 269, II, 'b'",
+    "url": "https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/100979/pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia do Servidor Público estadual",
+   "kind": "ponto_facultativo",
+   "rule": "10-28",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 20.756/2020, art. 269, II, c",
+   "note": "Sem expediente nas repartições estaduais (Estatuto do Servidor); não é feriado civil geral. Pode ser transferido por decreto (em 2026, para 30/10).",
+   "source": {
+    "citation": "Lei estadual GO nº 20.756/2020, art. 269, II, 'c' e § 1º",
+    "url": "https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/100979/pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Dia do Professor (15/10): ponto facultativo só para professores em regência; não incluído.",
+  "Transferências anuais por decreto (§ 1º do art. 269) não são modeladas; o app mostra a data-base com aviso."
+ ],
+ "notes": [
+  "Goiás não tem data magna instituída como feriado civil; as datas do Estatuto do Servidor valem para o serviço público estadual."
+ ]
+}

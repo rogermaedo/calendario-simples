@@ -1,0 +1,59 @@
+{
+ "id": "2111300",
+ "scope": "municipal",
+ "uf": "MA",
+ "name": "São Luís",
+ "jurisdiction": "São Luís (MA)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "São Pedro",
+   "kind": "feriado",
+   "rule": "06-29",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal",
+   "note": null,
+   "source": {
+    "citation": "Resolução-GP TJMA nº 131/2025 e Portaria PRMA nº 04/2026 (feriado municipal)",
+    "url": "https://www.tjma.jus.br/midia/portal/noticia/519639/tjma-divulga-os-feriados-forenses-de-2026",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Aniversário de São Luís e Natividade de Nossa Senhora",
+   "kind": "feriado",
+   "rule": "09-08",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal",
+   "note": null,
+   "source": {
+    "citation": "Portaria PRMA nº 04/2026 (MPF) e calendário forense TJMA 2026 (feriado municipal)",
+    "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ma/noticias/portaria-prma-ndeg-04-de-15-de-janeiro-de-2026-1-1.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Conceição",
+   "kind": "feriado",
+   "rule": "12-08",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 3.432/1996",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de São Luís nº 3.432, de 06/02/1996, conforme Portaria Presi SJMA nº 952",
+    "url": "https://trf1.jus.br/sjma/conteudo/files/SEI_17059481_Portaria_Presi_952.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Texto da Lei 3.432/1996 não obtido."
+ ],
+ "notes": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "3304557",
+ "scope": "municipal",
+ "uf": "RJ",
+ "name": "Rio de Janeiro",
+ "jurisdiction": "Rio de Janeiro (RJ)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Dia de São Sebastião",
+   "kind": "feriado",
+   "rule": "01-20",
+   "from": null,
+   "to": null,
+   "law": "Lei Orgânica do Município, art. 26",
+   "note": "Padroeiro da cidade.",
+   "source": {
+    "citation": "Lei Orgânica do Município do Rio de Janeiro, art. 26",
+    "url": "https://www.rio.rj.gov.br/dlstatic/10112/4946719/4126916/Lei_Organica_MRJ_comaltdo205.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Aniversário do Rio de Janeiro",
+   "kind": "data_comemorativa",
+   "rule": "03-01",
+   "from": null,
+   "to": null,
+   "law": "Lei Orgânica do Município, art. 27",
+   "note": "Não é feriado.",
+   "source": {
+    "citation": "Lei Orgânica do Município do Rio de Janeiro, art. 27",
+    "url": "https://www.rio.rj.gov.br/dlstatic/10112/4946719/4126916/Lei_Organica_MRJ_comaltdo205.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional (ou estadual) na mesma data não são duplicados. 23/04 e 20/11 também constam de lei municipal (fonte secundária), mas já são feriados estaduais."
+ ]
+}

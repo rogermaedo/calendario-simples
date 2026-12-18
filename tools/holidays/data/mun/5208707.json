@@ -1,0 +1,59 @@
+{
+ "id": "5208707",
+ "scope": "municipal",
+ "uf": "GO",
+ "name": "Goiânia",
+ "jurisdiction": "Goiânia (GO)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Nossa Senhora Auxiliadora",
+   "kind": "feriado",
+   "rule": "05-24",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal de 1956",
+   "note": "Padroeira de Goiânia.",
+   "source": {
+    "citation": "Lei municipal de Goiânia de 1956; feriado municipal confirmado pelo Decreto estadual GO nº 10.091/2022",
+    "url": "https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/105599/pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 100/1951",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Goiânia nº 100, de 11/12/1951, conforme Decreto municipal nº 2.673/2022",
+    "url": "https://www.goiania.go.gov.br/Download/legislacao/diariooficial/2022/do_20220614_000007819.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Aniversário de Goiânia",
+   "kind": "feriado",
+   "rule": "10-24",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 6.968/1991",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Goiânia nº 6.968, de 19/06/1991",
+    "url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/1991/lo_19910619_000006968.html",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional na mesma data (ex.: Sexta-feira da Paixão, Finados, 12 de outubro) não são duplicados."
+ ]
+}

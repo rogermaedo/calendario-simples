@@ -1,0 +1,47 @@
+{
+ "id": "4314902",
+ "scope": "municipal",
+ "uf": "RS",
+ "name": "Porto Alegre",
+ "jurisdiction": "Porto Alegre (RS)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Nossa Senhora dos Navegantes e Iemanjá",
+   "kind": "feriado",
+   "rule": "02-02",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 3.033/1967 (red. Lei nº 13.591/2023)",
+   "note": null,
+   "source": {
+    "citation": "Lei Municipal de Porto Alegre nº 3.033, de 30/06/1967, art. 1º, a, com redação da Lei nº 13.591, de 02/08/2023",
+    "url": "https://www.camarapoa.rs.gov.br/draco/processos/136951/Lei_13591_-_Promulgada.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 3.033/1967",
+   "note": null,
+   "source": {
+    "citation": "Lei Municipal de Porto Alegre nº 3.033/1967, art. 1º (feriados móveis)",
+    "url": "https://prefeitura.poa.br/gcs/noticias/aniversario-de-porto-alegre-nao-e-feriado-municipal",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Consciência Negra (Leis 9.252/2003 e 11.971/2015) suspensas/declaradas inconstitucionais pelo TJ-RS segundo imprensa; não incluído."
+ ],
+ "notes": [
+  "Feriados municipais que apenas repetem um feriado nacional na mesma data (Finados, Sexta-feira da Paixão) não são duplicados.",
+  "O aniversário de Porto Alegre (26/03) não é feriado municipal, segundo a Prefeitura."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "SE",
+ "scope": "estadual",
+ "uf": "SE",
+ "name": "Sergipe",
+ "jurisdiction": "Sergipe (SE)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Emancipação Política de Sergipe",
+   "kind": "feriado",
+   "rule": "07-08",
+   "from": null,
+   "to": null,
+   "law": "Constituição do Estado de Sergipe, art. 269",
+   "note": null,
+   "source": {
+    "citation": "Constituição do Estado de Sergipe, art. 269 (redação da EC nº 20, de 31/05/2000)",
+    "url": "https://www.emdagro.se.gov.br/wp-content/uploads/2020/05/Constitui%C3%A7%C3%A3o-do-Estado-de-Sergipe-atualizada-at%C3%A9-2019.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

@@ -1,0 +1,61 @@
+{
+ "id": "3550308",
+ "scope": "municipal",
+ "uf": "SP",
+ "name": "São Paulo",
+ "jurisdiction": "São Paulo (SP)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Aniversário de São Paulo",
+   "kind": "feriado",
+   "rule": "01-25",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 14.485/2007, art. 10",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de São Paulo nº 14.485, de 19/07/2007, art. 10",
+    "url": "https://saopaulo.sp.leg.br/iah/fulltext/leis/L14485.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 14.485/2007, art. 10",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de São Paulo nº 14.485, de 19/07/2007, art. 10",
+    "url": "https://saopaulo.sp.leg.br/iah/fulltext/leis/L14485.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia da Consciência Negra",
+   "kind": "feriado",
+   "rule": "11-20",
+   "from": null,
+   "to": 2023,
+   "law": "Lei municipal nº 14.485/2007, arts. 9º e 10",
+   "note": "A partir de 2024 coincide com o feriado nacional.",
+   "source": {
+    "citation": "Lei municipal de São Paulo nº 14.485, de 19/07/2007, arts. 9º e 10",
+    "url": "https://saopaulo.sp.leg.br/iah/fulltext/leis/L14485.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "2020: a Lei municipal 17.341/2020 autorizou antecipar feriados por decreto (pandemia); decretos não verificados."
+ ],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional (ou estadual) na mesma data não são duplicados."
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "RJ",
+ "scope": "estadual",
+ "uf": "RJ",
+ "name": "Rio de Janeiro",
+ "jurisdiction": "Rio de Janeiro (RJ)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Carnaval",
+   "kind": "feriado",
+   "rule": "E-47",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 5.243/2008",
+   "note": "Terça-feira de Carnaval. ADI 4131 pendente no STF.",
+   "source": {
+    "citation": "Lei estadual RJ nº 5.243, de 14/05/2008",
+    "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/063f7c027766eab48325744a007a4ab0?OpenDocument",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia de São Jorge",
+   "kind": "feriado",
+   "rule": "04-23",
+   "from": null,
+   "to": 2020,
+   "law": "Lei estadual nº 5.198/2008",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual RJ nº 5.198, de 05/03/2008",
+    "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/1baf90ca125ff96f8325740a00776600?OpenDocument",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia de São Jorge",
+   "kind": "feriado",
+   "rule": "04-23",
+   "from": 2022,
+   "to": null,
+   "law": "Lei estadual nº 5.198/2008",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual RJ nº 5.198, de 05/03/2008",
+    "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/1baf90ca125ff96f8325740a00776600?OpenDocument",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Feriado estadual (COVID-19)",
+   "kind": "feriado",
+   "rule": "2021-03-26",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 9.224/2021",
+   "note": "Medida de enfrentamento à COVID-19; não se aplicou a serviços essenciais.",
+   "source": {
+    "citation": "Lei estadual RJ nº 9.224, de 24/03/2021",
+    "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/2a28f8e0d1ecdd8e032586b50067bcb7?OpenDocument",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Tiradentes (antecipado no estado)",
+   "kind": "feriado",
+   "rule": "2021-03-29",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 9.224/2021",
+   "note": "Medida de enfrentamento à COVID-19; não se aplicou a serviços essenciais.",
+   "source": {
+    "citation": "Lei estadual RJ nº 9.224, de 24/03/2021",
+    "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/2a28f8e0d1ecdd8e032586b50067bcb7?OpenDocument",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia de São Jorge (antecipado)",
+   "kind": "feriado",
+   "rule": "2021-03-30",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 9.224/2021",
+   "note": "Medida de enfrentamento à COVID-19; não se aplicou a serviços essenciais.",
+   "source": {
+    "citation": "Lei estadual RJ nº 9.224, de 24/03/2021",
+    "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/2a28f8e0d1ecdd8e032586b50067bcb7?OpenDocument",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Feriado estadual (COVID-19)",
+   "kind": "feriado",
+   "rule": "2021-03-31",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 9.224/2021",
+   "note": "Medida de enfrentamento à COVID-19; não se aplicou a serviços essenciais.",
+   "source": {
+    "citation": "Lei estadual RJ nº 9.224, de 24/03/2021",
+    "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/2a28f8e0d1ecdd8e032586b50067bcb7?OpenDocument",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Feriado estadual (COVID-19)",
+   "kind": "feriado",
+   "rule": "2021-04-01",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 9.224/2021",
+   "note": "Medida de enfrentamento à COVID-19; não se aplicou a serviços essenciais.",
+   "source": {
+    "citation": "Lei estadual RJ nº 9.224, de 24/03/2021",
+    "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/2a28f8e0d1ecdd8e032586b50067bcb7?OpenDocument",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia de Zumbi dos Palmares",
+   "kind": "feriado",
+   "rule": "11-20",
+   "from": null,
+   "to": 2023,
+   "law": "Lei estadual nº 4.007/2002",
+   "note": "A partir de 2024 coincide com o feriado nacional.",
+   "source": {
+    "citation": "Lei estadual RJ nº 4.007, de 11/11/2002",
+    "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/80a541c3a5a9d63183256c7d0057bf25?OpenDocument",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": 2026,
+   "to": null,
+   "law": "Lei estadual nº 11.002/2025",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual RJ nº 11.002, de 22/10/2025; constitucionalidade confirmada na ADI 7898",
+    "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/46837e4d22b01f3503258d2c0048abda?OpenDocument",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia da Fusão (Dia do Estado do Rio de Janeiro)",
+   "kind": "data_comemorativa",
+   "rule": "03-15",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 4.308/2004",
+   "note": "Não é feriado.",
+   "source": {
+    "citation": "Lei estadual RJ nº 4.308, de 07/04/2004 (red. Lei nº 4.522/2005)",
+    "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/8484c8754930dfc983256e77005c674b?OpenDocument",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Leis 8.174/2018 (Dia das Mães) e 8.217/2018 (Cinzas p/ bancários): declaradas inconstitucionais pelo STF segundo fontes secundárias; excluídas.",
+  "ADI 4131 (Carnaval) sem resultado verificado."
+ ],
+ "notes": []
+}

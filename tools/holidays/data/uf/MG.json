@@ -1,0 +1,57 @@
+{
+ "id": "MG",
+ "scope": "estadual",
+ "uf": "MG",
+ "name": "Minas Gerais",
+ "jurisdiction": "Minas Gerais (MG)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Data Magna de Minas Gerais",
+   "kind": "feriado",
+   "rule": "04-21",
+   "from": null,
+   "to": null,
+   "law": "Constituição do Estado de MG, art. 256, I",
+   "note": "Coincide com Tiradentes (feriado nacional).",
+   "source": {
+    "citation": "Constituição do Estado de Minas Gerais, art. 256, I (EC nº 89/2011)",
+    "url": "https://www.almg.gov.br/legislacao-mineira/texto/CON/1989/1989/?cons=1",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia de Minas",
+   "kind": "data_comemorativa",
+   "rule": "07-16",
+   "from": null,
+   "to": null,
+   "law": "Constituição do Estado de MG, art. 256, II",
+   "note": "Não é feriado.",
+   "source": {
+    "citation": "Constituição do Estado de Minas Gerais, art. 256, II",
+    "url": "https://www.almg.gov.br/legislacao-mineira/texto/CON/1989/1989/?cons=1",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia dos Gerais",
+   "kind": "data_comemorativa",
+   "rule": "12-08",
+   "from": null,
+   "to": null,
+   "law": "Constituição do Estado de MG, art. 256, III",
+   "note": "Não é feriado estadual.",
+   "source": {
+    "citation": "Constituição do Estado de Minas Gerais, art. 256, III (EC nº 89/2011)",
+    "url": "https://www.almg.gov.br/legislacao-mineira/texto/CON/1989/1989/?cons=1",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

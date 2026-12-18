@@ -1,0 +1,151 @@
+{
+ "id": "2304400",
+ "scope": "municipal",
+ "uf": "CE",
+ "name": "Fortaleza",
+ "jurisdiction": "Fortaleza (CE)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "São José",
+   "kind": "feriado",
+   "rule": "03-19",
+   "from": 2004,
+   "to": null,
+   "law": "Lei municipal nº 8.796/2003",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Fortaleza nº 8.796, de 09/12/2003, art. 1º",
+    "url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2003/3331/3331_texto_integral.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Assunção",
+   "kind": "feriado",
+   "rule": "08-15",
+   "from": 2004,
+   "to": 2019,
+   "law": "Lei municipal nº 8.796/2003",
+   "note": "Padroeira de Fortaleza.",
+   "source": {
+    "citation": "Lei municipal de Fortaleza nº 8.796, de 09/12/2003, art. 1º",
+    "url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2003/3331/3331_texto_integral.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Assunção",
+   "kind": "feriado",
+   "rule": "08-15",
+   "from": 2021,
+   "to": null,
+   "law": "Lei municipal nº 8.796/2003",
+   "note": "Padroeira de Fortaleza.",
+   "source": {
+    "citation": "Lei municipal de Fortaleza nº 8.796, de 09/12/2003, art. 1º",
+    "url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2003/3331/3331_texto_integral.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Assunção (antecipado)",
+   "kind": "feriado",
+   "rule": "2020-05-27",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 11.005/2020",
+   "note": "Feriado de 15/08/2020 antecipado (pandemia).",
+   "source": {
+    "citation": "Lei municipal de Fortaleza nº 11.005, de 26/05/2020",
+    "url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2020/12958/lei_no_11005.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": 2004,
+   "to": 2019,
+   "law": "Lei municipal nº 8.796/2003",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Fortaleza nº 8.796, de 09/12/2003, art. 1º",
+    "url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2003/3331/3331_texto_integral.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": 2021,
+   "to": null,
+   "law": "Lei municipal nº 8.796/2003",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Fortaleza nº 8.796, de 09/12/2003, art. 1º",
+    "url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2003/3331/3331_texto_integral.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi (antecipado)",
+   "kind": "feriado",
+   "rule": "2020-05-28",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 11.005/2020",
+   "note": "Feriado de Corpus Christi de 2020 antecipado (pandemia).",
+   "source": {
+    "citation": "Lei municipal de Fortaleza nº 11.005, de 26/05/2020",
+    "url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2020/12958/lei_no_11005.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Tricentenário de Fortaleza",
+   "kind": "feriado",
+   "rule": "2026-04-13",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 11.649/2026",
+   "note": "Feriado excepcional, somente em 2026.",
+   "source": {
+    "citation": "Lei municipal de Fortaleza nº 11.649, de 08/04/2026",
+    "url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14390/lei_no_11.649_de_08_de_abril_de_2026_-_rfpl_0185-2026.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Aniversário de Fortaleza",
+   "kind": "data_comemorativa",
+   "rule": "04-13",
+   "from": 1994,
+   "to": null,
+   "law": "Lei municipal nº 7.535/1994",
+   "note": "Data cívica; não é feriado (exceto em 2026).",
+   "source": {
+    "citation": "Lei municipal de Fortaleza nº 7.535, de 16/06/1994 (citada na Lei nº 11.649/2026)",
+    "url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14390/lei_no_11.649_de_08_de_abril_de_2026_-_rfpl_0185-2026.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Leis de 1962 e 1987 sobre dias de comerciários (30/10 e 28/10): validade duvidosa após a Lei 9.093/1995; não incluídas."
+ ],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional (ou estadual) na mesma data não são duplicados."
+ ]
+}

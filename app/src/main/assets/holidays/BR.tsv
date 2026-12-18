@@ -1,0 +1,73 @@
+# Calendário Simples — gerado por tools/holidays/holidays.py a partir de tools/holidays/data. Não editar.
+@jurisdiction	Brasil
+@reviewed	2026-12-17
+@coverage	2020	2035
+@federal-optional-years	2020,2021,2022,2023,2024,2025,2026
+F	01-01	-	-	Confraternização Universal	Lei nº 662/1949 (red. Lei nº 10.607/2002)	-
+F	04-21	-	-	Tiradentes	Lei nº 662/1949 (red. Lei nº 10.607/2002)	-
+F	05-01	-	-	Dia Mundial do Trabalho	Lei nº 662/1949 (red. Lei nº 10.607/2002)	-
+F	09-07	-	-	Independência do Brasil	Lei nº 662/1949 (red. Lei nº 10.607/2002)	-
+F	10-12	-	-	Nossa Senhora Aparecida	Lei nº 6.802/1980	-
+F	11-02	-	-	Finados	Lei nº 662/1949 (red. Lei nº 10.607/2002)	-
+F	11-15	-	-	Proclamação da República	Lei nº 662/1949 (red. Lei nº 10.607/2002)	-
+F	11-20	2024	-	Dia Nacional de Zumbi e da Consciência Negra	Lei nº 14.759/2023	-
+F	12-25	-	-	Natal	Lei nº 662/1949 (red. Lei nº 10.607/2002)	-
+F	E-2	-	-	Paixão de Cristo	Lei nº 9.093/1995, art. 2º; portarias federais anuais	A Lei nº 9.093/1995 inclui a Sexta-feira da Paixão entre os feriados religiosos; as portarias federais a listam como feriado nacional.
+P	2020-02-24	-	-	Carnaval	Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020	-
+P	2020-02-25	-	-	Carnaval	Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020	-
+P	2020-02-26	-	-	Quarta-feira de Cinzas	Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020	Até as 14 horas.
+P	2020-06-11	-	-	Corpus Christi	Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020	-
+P	2020-10-30	-	-	Dia do Servidor Público	Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020	Comemoração transferida de 28/10 pela Portaria ME nº 362/2020.
+P	2020-12-24	-	-	Véspera de Natal	Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020	Após as 14 horas.
+P	2020-12-31	-	-	Véspera de Ano Novo	Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020	Após as 14 horas.
+P	2021-02-15	-	-	Carnaval	Portaria ME nº 430/2020 e alterações	-
+P	2021-02-16	-	-	Carnaval	Portaria ME nº 430/2020 e alterações	-
+P	2021-02-17	-	-	Quarta-feira de Cinzas	Portaria ME nº 430/2020 e alterações	Até as 14 horas.
+P	2021-04-01	-	-	Ponto facultativo	Portaria ME nº 430/2020 e alterações	Incluído pela Portaria ME nº 3.776/2021.
+P	2021-06-03	-	-	Corpus Christi	Portaria ME nº 430/2020 e alterações	-
+P	2021-06-04	-	-	Ponto facultativo	Portaria ME nº 430/2020 e alterações	Incluído pela Portaria ME nº 6.146/2021.
+P	2021-10-11	-	-	Ponto facultativo	Portaria ME nº 430/2020 e alterações	Incluído pela Portaria ME nº 11.923/2021.
+P	2021-11-01	-	-	Dia do Servidor Público	Portaria ME nº 430/2020 e alterações	Comemoração do dia 28/10 transferida para 1º/11.
+P	2021-12-24	-	-	Véspera de Natal	Portaria ME nº 430/2020 e alterações	Após as 14 horas.
+P	2021-12-31	-	-	Véspera de Ano Novo	Portaria ME nº 430/2020 e alterações	Após as 14 horas.
+P	2022-02-28	-	-	Carnaval	Portaria ME nº 14.817/2021 e alterações	-
+P	2022-03-01	-	-	Carnaval	Portaria ME nº 14.817/2021 e alterações	-
+P	2022-03-02	-	-	Quarta-feira de Cinzas	Portaria ME nº 14.817/2021 e alterações	Até as 14 horas.
+P	2022-04-22	-	-	Ponto facultativo	Portaria ME nº 14.817/2021 e alterações	Incluído pela Portaria ME nº 3.413/2022.
+P	2022-06-16	-	-	Corpus Christi	Portaria ME nº 14.817/2021 e alterações	-
+P	2022-06-17	-	-	Ponto facultativo	Portaria ME nº 14.817/2021 e alterações	Incluído pela Portaria ME nº 5.407/2022.
+P	2022-10-28	-	-	Dia do Servidor Público	Portaria ME nº 14.817/2021 e alterações	-
+P	2022-11-14	-	-	Ponto facultativo	Portaria ME nº 14.817/2021 e alterações	Incluído pela Portaria ME nº 9.796/2022.
+P	2023-02-20	-	-	Carnaval	Portaria ME nº 11.090/2022 e alterações	-
+P	2023-02-21	-	-	Carnaval	Portaria ME nº 11.090/2022 e alterações	-
+P	2023-02-22	-	-	Quarta-feira de Cinzas	Portaria ME nº 11.090/2022 e alterações	Até as 14 horas.
+P	2023-06-08	-	-	Corpus Christi	Portaria ME nº 11.090/2022 e alterações	-
+P	2023-06-09	-	-	Ponto facultativo	Portaria ME nº 11.090/2022 e alterações	Incluído pela Portaria MGI nº 2.386/2023.
+P	2023-10-13	-	-	Ponto facultativo	Portaria ME nº 11.090/2022 e alterações	Incluído pela Portaria MGI nº 6.142/2023.
+P	2023-10-28	-	-	Dia do Servidor Público	Portaria ME nº 11.090/2022 e alterações	-
+P	2024-02-12	-	-	Carnaval	Portaria MGI nº 8.617/2023	-
+P	2024-02-13	-	-	Carnaval	Portaria MGI nº 8.617/2023	-
+P	2024-02-14	-	-	Quarta-feira de Cinzas	Portaria MGI nº 8.617/2023	Até as 14 horas.
+P	2024-05-30	-	-	Corpus Christi	Portaria MGI nº 8.617/2023	-
+P	2024-05-31	-	-	Ponto facultativo	Portaria MGI nº 8.617/2023	-
+P	2024-10-28	-	-	Dia do Servidor Público federal	Portaria MGI nº 8.617/2023	-
+P	2024-12-24	-	-	Véspera de Natal	Portaria MGI nº 8.617/2023	Após as 14 horas.
+P	2024-12-31	-	-	Véspera de Ano Novo	Portaria MGI nº 8.617/2023	Após as 14 horas.
+P	2025-03-03	-	-	Carnaval	Portaria MGI nº 9.783/2024 e alteração	-
+P	2025-03-04	-	-	Carnaval	Portaria MGI nº 9.783/2024 e alteração	-
+P	2025-03-05	-	-	Quarta-feira de Cinzas	Portaria MGI nº 9.783/2024 e alteração	Até as 14 horas.
+P	2025-05-02	-	-	Ponto facultativo	Portaria MGI nº 9.783/2024 e alteração	Incluído pela Portaria MGI nº 3.197/2025; somente onde estado, DF ou município decretou ponto facultativo na mesma data.
+P	2025-06-19	-	-	Corpus Christi	Portaria MGI nº 9.783/2024 e alteração	-
+P	2025-06-20	-	-	Ponto facultativo	Portaria MGI nº 9.783/2024 e alteração	-
+P	2025-10-27	-	-	Dia do Servidor Público federal	Portaria MGI nº 9.783/2024 e alteração	Comemoração do dia 28/10 no dia 27.
+P	2025-12-24	-	-	Véspera de Natal	Portaria MGI nº 9.783/2024 e alteração	Após as 13 horas.
+P	2025-12-31	-	-	Véspera de Ano Novo	Portaria MGI nº 9.783/2024 e alteração	Após as 13 horas.
+P	2026-02-16	-	-	Carnaval	Portaria MGI nº 11.460/2025 e alteração	-
+P	2026-02-17	-	-	Carnaval	Portaria MGI nº 11.460/2025 e alteração	-
+P	2026-02-18	-	-	Quarta-feira de Cinzas	Portaria MGI nº 11.460/2025 e alteração	Até as 14 horas.
+P	2026-04-20	-	-	Ponto facultativo	Portaria MGI nº 11.460/2025 e alteração	-
+P	2026-06-04	-	-	Corpus Christi	Portaria MGI nº 11.460/2025 e alteração	-
+P	2026-06-05	-	-	Ponto facultativo	Portaria MGI nº 11.460/2025 e alteração	-
+P	2026-10-30	-	-	Dia do Servidor Público federal	Portaria MGI nº 11.460/2025 e alteração	Comemoração do dia 28/10 transferida para 30/10 pela Portaria MGI nº 8.821/2026.
+P	2026-12-24	-	-	Véspera de Natal	Portaria MGI nº 11.460/2025 e alteração	Após as 13 horas.
+P	2026-12-31	-	-	Véspera de Ano Novo	Portaria MGI nº 11.460/2025 e alteração	Após as 13 horas.

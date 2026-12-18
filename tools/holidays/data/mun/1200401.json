@@ -1,0 +1,32 @@
+{
+ "id": "1200401",
+ "scope": "municipal",
+ "uf": "AC",
+ "name": "Rio Branco",
+ "jurisdiction": "Rio Branco (AC)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Aniversário de Rio Branco",
+   "kind": "feriado",
+   "rule": "12-28",
+   "from": 2006,
+   "to": null,
+   "law": "Lei municipal nº 1.557/2005 (red. Lei nº 1.609/2006)",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Rio Branco nº 1.557, de 05/12/2005, art. 1º, parágrafo único (Lei nº 1.609/2006)",
+    "url": "https://sapl.riobranco.ac.leg.br/media/sapl/public/normajuridica/2006/106/1609.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "8 de março municipal (Lei 1.156/1994) coincide com o feriado estadual; não duplicado.",
+  "Não localizada lei municipal de feriados religiosos."
+ ],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional (ou estadual) na mesma data não são duplicados."
+ ]
+}

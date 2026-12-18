@@ -1,0 +1,45 @@
+{
+ "id": "1721000",
+ "scope": "municipal",
+ "uf": "TO",
+ "name": "Palmas",
+ "jurisdiction": "Palmas (TO)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "São José",
+   "kind": "feriado",
+   "rule": "03-19",
+   "from": 1996,
+   "to": null,
+   "law": "Lei municipal nº 577/1996",
+   "note": "Padroeiro de Palmas.",
+   "source": {
+    "citation": "Lei municipal de Palmas nº 577, de 02/04/1996, art. 1º, III",
+    "url": "https://legislativo.palmas.to.gov.br/media/leis/LEI%20ORDINARIA%20N%C2%BA%20577%20de%2002-04-1996%2013-18-58.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Aniversário de Palmas",
+   "kind": "feriado",
+   "rule": "05-20",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 108/1991",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Palmas nº 108/1991, mantida pela Lei nº 577/1996, art. 2º",
+    "url": "https://legislativo.palmas.to.gov.br/media/leis/LEI%20ORDINARIA%20N%C2%BA%20577%20de%2002-04-1996%2013-18-58.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional (ou estadual) na mesma data não são duplicados.",
+  "Corpus Christi é ponto facultativo por decreto anual em Palmas."
+ ]
+}

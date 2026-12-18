@@ -1,0 +1,29 @@
+{
+ "id": "PI",
+ "scope": "estadual",
+ "uf": "PI",
+ "name": "Piauí",
+ "jurisdiction": "Piauí (PI)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Dia do Piauí",
+   "kind": "feriado",
+   "rule": "10-19",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 176/1937",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual PI nº 176, de 30/08/1937, c/c Lei federal nº 9.093/1995; Portaria TRE-PI nº 479/2025",
+    "url": "https://www.tre-pi.jus.br/legislacao/portarias-normativas-tre-pi/portarias-2025/arquivos-2025/portaria-presidencia-tre-pi-no-479-2025/@@display-file/file/portaria-presidencia-tre-pi-no-479-de-13-de-outubo-2025.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "13 de março (Batalha do Jenipapo): sem lei estadual localizada; não incluído."
+ ],
+ "notes": []
+}

@@ -1,0 +1,89 @@
+{
+ "id": "1400100",
+ "scope": "municipal",
+ "uf": "RR",
+ "name": "Boa Vista",
+ "jurisdiction": "Boa Vista (RR)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "São Sebastião",
+   "kind": "feriado",
+   "rule": "01-20",
+   "from": 1984,
+   "to": null,
+   "law": "Lei municipal nº 104/1984",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Boa Vista nº 104, de 06/09/1984, art. 1º",
+    "url": "https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/1984/916/lei_no_104_de_03_de_setembro_de_1984.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "São Pedro",
+   "kind": "feriado",
+   "rule": "06-29",
+   "from": 1984,
+   "to": null,
+   "law": "Lei municipal nº 104/1984",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Boa Vista nº 104, de 06/09/1984, art. 1º",
+    "url": "https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/1984/916/lei_no_104_de_03_de_setembro_de_1984.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Aniversário de Boa Vista",
+   "kind": "feriado",
+   "rule": "07-09",
+   "from": 1990,
+   "to": null,
+   "law": "Lei municipal nº 227/1990",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Boa Vista nº 227, de 06/07/1990",
+    "url": "https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/1990/1069/lei_no_227_de_06_de_julho_de_1990.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Conceição",
+   "kind": "feriado",
+   "rule": "12-08",
+   "from": 1984,
+   "to": null,
+   "law": "Lei municipal nº 104/1984",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Boa Vista nº 104, de 06/09/1984, art. 1º",
+    "url": "https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/1984/916/lei_no_104_de_03_de_setembro_de_1984.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia Municipal da Consciência Negra",
+   "kind": "feriado",
+   "rule": "11-20",
+   "from": 2016,
+   "to": 2023,
+   "law": "Lei municipal nº 1.705/2016",
+   "note": "A partir de 2024 coincide com o feriado nacional.",
+   "source": {
+    "citation": "Lei municipal de Boa Vista nº 1.705, de 14/06/2016",
+    "url": "https://sapl.boavista.rr.leg.br/media/./sapl/public/normajuridica/2016/318/318_texto_integral.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional (ou estadual) na mesma data não são duplicados."
+ ]
+}

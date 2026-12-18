@@ -1,0 +1,13 @@
+# Calendário Simples — gerado por tools/holidays/holidays.py a partir de tools/holidays/data. Não editar.
+@jurisdiction	Rio de Janeiro (RJ)
+C	03-15	-	-	Dia da Fusão (Dia do Estado do Rio de Janeiro)	Lei estadual nº 4.308/2004	Não é feriado.
+F	04-23	-	2020	Dia de São Jorge	Lei estadual nº 5.198/2008	-
+F	04-23	2022	-	Dia de São Jorge	Lei estadual nº 5.198/2008	-
+F	11-20	-	2023	Dia de Zumbi dos Palmares	Lei estadual nº 4.007/2002	A partir de 2024 coincide com o feriado nacional.
+F	E+60	2026	-	Corpus Christi	Lei estadual nº 11.002/2025	-
+F	E-47	-	-	Carnaval	Lei estadual nº 5.243/2008	Terça-feira de Carnaval. ADI 4131 pendente no STF.
+F	2021-03-26	-	-	Feriado estadual (COVID-19)	Lei estadual nº 9.224/2021	Medida de enfrentamento à COVID-19; não se aplicou a serviços essenciais.
+F	2021-03-29	-	-	Tiradentes (antecipado no estado)	Lei estadual nº 9.224/2021	Medida de enfrentamento à COVID-19; não se aplicou a serviços essenciais.
+F	2021-03-30	-	-	Dia de São Jorge (antecipado)	Lei estadual nº 9.224/2021	Medida de enfrentamento à COVID-19; não se aplicou a serviços essenciais.
+F	2021-03-31	-	-	Feriado estadual (COVID-19)	Lei estadual nº 9.224/2021	Medida de enfrentamento à COVID-19; não se aplicou a serviços essenciais.
+F	2021-04-01	-	-	Feriado estadual (COVID-19)	Lei estadual nº 9.224/2021	Medida de enfrentamento à COVID-19; não se aplicou a serviços essenciais.

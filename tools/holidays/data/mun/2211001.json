@@ -1,0 +1,44 @@
+{
+ "id": "2211001",
+ "scope": "municipal",
+ "uf": "PI",
+ "name": "Teresina",
+ "jurisdiction": "Teresina (PI)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Aniversário de Teresina",
+   "kind": "feriado",
+   "rule": "08-16",
+   "from": 1994,
+   "to": null,
+   "law": "Lei municipal nº 2.275/1994",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Teresina nº 2.275, de 11/01/1994, conforme Portaria TRE-PI nº 479/2025",
+    "url": "https://www.tre-pi.jus.br/legislacao/portarias-normativas-tre-pi/portarias-2025/arquivos-2025/portaria-presidencia-tre-pi-no-479-2025/@@display-file/file/portaria-presidencia-tre-pi-no-479-de-13-de-outubo-2025.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Conceição",
+   "kind": "feriado",
+   "rule": "12-08",
+   "from": 1994,
+   "to": null,
+   "law": "Lei municipal nº 2.275/1994",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Teresina nº 2.275, de 11/01/1994, conforme Portaria TRE-PI nº 479/2025",
+    "url": "https://www.tre-pi.jus.br/legislacao/portarias-normativas-tre-pi/portarias-2025/arquivos-2025/portaria-presidencia-tre-pi-no-479-2025/@@display-file/file/portaria-presidencia-tre-pi-no-479-de-13-de-outubo-2025.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Antecipações de 2020 (08/12 → 22/05) e 2021 (16/08 → 31/03) vistas só em fontes secundárias; o app mostra as datas regulares."
+ ],
+ "notes": []
+}

@@ -1,0 +1,75 @@
+{
+ "id": "AP",
+ "scope": "estadual",
+ "uf": "AP",
+ "name": "Amapá",
+ "jurisdiction": "Amapá (AP)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "São José",
+   "kind": "feriado",
+   "rule": "03-19",
+   "from": 2002,
+   "to": null,
+   "law": "Lei estadual nº 667/2002",
+   "note": "Padroeiro do Estado.",
+   "source": {
+    "citation": "Lei estadual AP nº 0667, de 16/04/2002",
+    "url": "https://elegis.al.ap.leg.br/portal/legislacao/649",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia de Cabralzinho",
+   "kind": "feriado",
+   "rule": "05-15",
+   "from": 2018,
+   "to": null,
+   "law": "Lei estadual nº 2.213/2017",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual AP nº 2.213, de 11/07/2017",
+    "url": "https://elegis.al.ap.leg.br/portal/proposicao/45277/texto-integral",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Criação do Território do Amapá (Data Magna)",
+   "kind": "feriado",
+   "rule": "09-13",
+   "from": null,
+   "to": null,
+   "law": "Constituição do Estado do Amapá, art. 355",
+   "note": null,
+   "source": {
+    "citation": "Constituição do Estado do Amapá, art. 355",
+    "url": "http://silegis.al.ap.leg.br/proposicaopdf/2CEatualizadaeconsolidadaateEC071comSumario.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia Estadual da Consciência Negra",
+   "kind": "feriado",
+   "rule": "11-20",
+   "from": 2008,
+   "to": 2023,
+   "law": "Lei estadual nº 1.169/2007",
+   "note": "A partir de 2024 coincide com o feriado nacional.",
+   "source": {
+    "citation": "Lei estadual AP nº 1.169, de 27/12/2007",
+    "url": "https://elegis.al.ap.leg.br/portal/legislacao/1029",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "São Tiago (25/07): feriado declarado inconstitucional (ADI 4.820) e convertido em data comemorativa em 2019; não incluído.",
+  "Feriados religiosos estaduais podem ser questionados pela tese da ADI 4.820; sem decisão contra estas leis."
+ ],
+ "notes": []
+}

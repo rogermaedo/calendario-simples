@@ -1,0 +1,111 @@
+{
+ "id": "AC",
+ "scope": "estadual",
+ "uf": "AC",
+ "name": "Acre",
+ "jurisdiction": "Acre (AC)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Dia do Católico",
+   "kind": "feriado",
+   "rule": "01-20",
+   "from": 2017,
+   "to": null,
+   "law": "Lei estadual nº 3.137/2016",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual AC nº 3.137, de 28/06/2016",
+    "url": "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/7141",
+    "official": true
+   },
+   "verified": "2026-12-17",
+   "transfer": "AC-2126"
+  },
+  {
+   "name": "Dia do Evangélico",
+   "kind": "feriado",
+   "rule": "01-23",
+   "from": 2004,
+   "to": null,
+   "law": "Lei estadual nº 1.538/2004",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual AC nº 1.538, de 29/01/2004",
+    "url": "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/5497",
+    "official": true
+   },
+   "verified": "2026-12-17",
+   "transfer": "AC-2126"
+  },
+  {
+   "name": "Dia Internacional da Mulher",
+   "kind": "feriado",
+   "rule": "03-08",
+   "from": 2002,
+   "to": null,
+   "law": "Lei estadual nº 1.411/2001",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual AC nº 1.411, de 14/09/2001",
+    "url": "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/5382",
+    "official": true
+   },
+   "verified": "2026-12-17",
+   "transfer": "AC-2126"
+  },
+  {
+   "name": "Aniversário do Acre (Data Magna)",
+   "kind": "feriado",
+   "rule": "06-15",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 14/1964",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual AC nº 14, de 02/09/1964",
+    "url": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1964/14/14_texto_integral.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia da Amazônia",
+   "kind": "feriado",
+   "rule": "09-05",
+   "from": 1969,
+   "to": null,
+   "law": "Lei estadual nº 243/1968",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual AC nº 243, de 04/12/1968, art. 2º",
+    "url": "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/7592",
+    "official": true
+   },
+   "verified": "2026-12-17",
+   "transfer": "AC-2126"
+  },
+  {
+   "name": "Tratado de Petrópolis",
+   "kind": "feriado",
+   "rule": "11-17",
+   "from": 1966,
+   "to": null,
+   "law": "Lei estadual nº 57/1965",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual AC nº 57, de 14/12/1965",
+    "url": "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/7943",
+    "official": true
+   },
+   "verified": "2026-12-17",
+   "transfer": "AC-2126"
+  }
+ ],
+ "unresolved": [
+  "06/08 (Revolução Acreana) é ponto facultativo por decreto anual; não incluído."
+ ],
+ "notes": [
+  "Lei estadual nº 2.126/2009 (red. Lei nº 2.247/2009, https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/8517): feriados estaduais que caem de terça a quinta são comemorados na sexta-feira da mesma semana, exceto o aniversário do Estado; havendo mais de um na semana, ficam em dias consecutivos. A ferramenta expande essa regra em datas concretas por ano."
+ ]
+}

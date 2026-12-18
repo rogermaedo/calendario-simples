@@ -1,0 +1,44 @@
+{
+ "id": "PR",
+ "scope": "estadual",
+ "uf": "PR",
+ "name": "Paraná",
+ "jurisdiction": "Paraná (PR)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Emancipação Política do Paraná (feriado revogado)",
+   "kind": "feriado",
+   "rule": "12-19",
+   "from": null,
+   "to": 2013,
+   "law": "Lei estadual nº 4.658/1962 (revogada em 2014)",
+   "note": null,
+   "source": {
+    "citation": "Lei Estadual PR nº 4.658, de 18/12/1962; revogada pela Lei nº 18.384, de 17/12/2014",
+    "url": "https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=12494&indice=1&totalRegistros=1",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Emancipação Política do Paraná",
+   "kind": "data_comemorativa",
+   "rule": "12-19",
+   "from": 2014,
+   "to": null,
+   "law": "Lei estadual nº 18.384/2014",
+   "note": "Não é feriado civil desde 2014; eventual ponto facultativo estadual é definido por decreto.",
+   "source": {
+    "citation": "Lei Estadual PR nº 18.384, de 17/12/2014, arts. 1º a 3º",
+    "url": "https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=134573&indice=1&totalRegistros=1",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": [
+  "O Paraná não possui feriado estadual em vigor."
+ ]
+}

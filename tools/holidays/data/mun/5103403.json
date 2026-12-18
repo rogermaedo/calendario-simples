@@ -1,0 +1,59 @@
+{
+ "id": "5103403",
+ "scope": "municipal",
+ "uf": "MT",
+ "name": "Cuiabá",
+ "jurisdiction": "Cuiabá (MT)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Fundação de Cuiabá",
+   "kind": "feriado",
+   "rule": "04-08",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal; Decreto nº 11.585/2025",
+   "note": null,
+   "source": {
+    "citation": "Decreto municipal de Cuiabá nº 11.585/2025 (calendário de 2026), com base nas Leis nº 1.077/1968, 3.991/2000 e 5.576/2012",
+    "url": "https://gazetamunicipal.cuiaba.mt.gov.br/api/editions/viewPdf/11540",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal; Decreto nº 11.585/2025",
+   "note": null,
+   "source": {
+    "citation": "Decreto municipal de Cuiabá nº 11.585/2025 (calendário de 2026)",
+    "url": "https://gazetamunicipal.cuiaba.mt.gov.br/api/editions/viewPdf/11540",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Conceição",
+   "kind": "feriado",
+   "rule": "12-08",
+   "from": 2012,
+   "to": null,
+   "law": "Lei municipal nº 5.576/2012",
+   "note": null,
+   "source": {
+    "citation": "Decreto municipal de Cuiabá nº 11.585/2025; Lei municipal nº 5.576/2012",
+    "url": "https://gazetamunicipal.cuiaba.mt.gov.br/api/editions/viewPdf/11540",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Correspondência entre cada lei municipal citada e cada data não confirmada no texto das leis."
+ ],
+ "notes": []
+}

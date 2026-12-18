@@ -1,0 +1,46 @@
+{
+ "id": "2927408",
+ "scope": "municipal",
+ "uf": "BA",
+ "name": "Salvador",
+ "jurisdiction": "Salvador (BA)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "São João",
+   "kind": "feriado",
+   "rule": "06-24",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal",
+   "note": null,
+   "source": {
+    "citation": "Decreto Judiciário TJBA nº 951/2024 (feriados municipais instituídos em lei)",
+    "url": "https://www.tjba.jus.br/portal/wp-content/uploads/2024/12/decreto-judiciario-n.-951-2024.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Conceição da Praia",
+   "kind": "feriado",
+   "rule": "12-08",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal",
+   "note": null,
+   "source": {
+    "citation": "Decreto Judiciário TJBA nº 951/2024 (feriados municipais instituídos em lei)",
+    "url": "https://www.tjba.jus.br/portal/wp-content/uploads/2024/12/decreto-judiciario-n.-951-2024.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Não confirmado se Corpus Christi é feriado municipal em Salvador; não incluído."
+ ],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional na mesma data (ex.: Sexta-feira da Paixão, Finados, 12 de outubro) não são duplicados."
+ ]
+}

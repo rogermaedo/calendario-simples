@@ -1,0 +1,62 @@
+{
+ "id": "1100205",
+ "scope": "municipal",
+ "uf": "RO",
+ "name": "Porto Velho",
+ "jurisdiction": "Porto Velho (RO)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Instalação de Porto Velho e São Francisco de Sales",
+   "kind": "feriado",
+   "rule": "01-24",
+   "from": 1980,
+   "to": null,
+   "law": "Lei municipal nº 190/1980",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Porto Velho nº 190, de 14/10/1980, art. 1º",
+    "url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/1980/4274/lei_190_14-10-1980.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora Auxiliadora",
+   "kind": "feriado",
+   "rule": "05-24",
+   "from": 1980,
+   "to": null,
+   "law": "Lei municipal nº 190/1980",
+   "note": "Padroeira de Porto Velho.",
+   "source": {
+    "citation": "Lei municipal de Porto Velho nº 190, de 14/10/1980, art. 1º",
+    "url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/1980/4274/lei_190_14-10-1980.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Criação do Município e Santa Terezinha",
+   "kind": "feriado",
+   "rule": "10-02",
+   "from": 1980,
+   "to": null,
+   "law": "Lei municipal nº 190/1980",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Porto Velho nº 190, de 14/10/1980, art. 1º",
+    "url": "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/1980/4274/lei_190_14-10-1980.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "2020: 02/10 antecipado para 12/06 pelo Decreto 16.715/2020 (não verificado no texto).",
+  "Terça de Carnaval (Lei 2.190/2014) declarada inconstitucional pelo TJRO; não incluída."
+ ],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional (ou estadual) na mesma data não são duplicados."
+ ]
+}

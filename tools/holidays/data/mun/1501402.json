@@ -1,0 +1,76 @@
+{
+ "id": "1501402",
+ "scope": "municipal",
+ "uf": "PA",
+ "name": "Belém",
+ "jurisdiction": "Belém (PA)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 6.306/1967",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Belém nº 6.306, de 01/03/1967, art. 1º",
+    "url": "https://sistemas.belem.pa.gov.br/leisedecretos-api/lei/1509",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Conceição",
+   "kind": "feriado",
+   "rule": "12-08",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 6.306/1967",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Belém nº 6.306, de 01/03/1967, art. 1º",
+    "url": "https://sistemas.belem.pa.gov.br/leisedecretos-api/lei/1509",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Feriado da COP30",
+   "kind": "feriado",
+   "rule": "2025-11-06",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 10.212/2025",
+   "note": "Somente em 2025; não se aplicou a serviços essenciais.",
+   "source": {
+    "citation": "Lei municipal de Belém nº 10.212, de 15/10/2025",
+    "url": "https://cdn-belem.n2gov.com.br/uploads/1011.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Feriado da COP30",
+   "kind": "feriado",
+   "rule": "2025-11-07",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 10.212/2025",
+   "note": "Somente em 2025; não se aplicou a serviços essenciais.",
+   "source": {
+    "citation": "Lei municipal de Belém nº 10.212, de 15/10/2025",
+    "url": "https://cdn-belem.n2gov.com.br/uploads/1011.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Círio de Nazaré e Recírio não são feriados legais; Recírio é ponto facultativo por decreto anual."
+ ],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional (ou estadual) na mesma data não são duplicados."
+ ]
+}

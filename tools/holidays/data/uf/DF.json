@@ -1,0 +1,61 @@
+{
+ "id": "DF",
+ "scope": "estadual",
+ "uf": "DF",
+ "name": "Distrito Federal",
+ "jurisdiction": "Distrito Federal (DF)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Fundação de Brasília",
+   "kind": "feriado",
+   "rule": "04-21",
+   "from": null,
+   "to": null,
+   "law": "Lei distrital nº 72/1989, art. 1º, I",
+   "note": "Coincide com Tiradentes (feriado nacional).",
+   "source": {
+    "citation": "Lei distrital nº 72, de 27/12/1989, art. 1º, I",
+    "url": "https://www.sinj.df.gov.br/sinj/Norma/18459/Lei_72_1989.html",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": 2026,
+   "to": null,
+   "law": "Lei distrital nº 72/1989, art. 1º, parágrafo único",
+   "note": "Embora a lei o declare feriado, os decretos de 2023 a 2025 o trataram como ponto facultativo.",
+   "source": {
+    "citation": "Lei distrital nº 72/1989, art. 1º, parágrafo único; Decreto distrital nº 48.117/2025 (calendário de 2026)",
+    "url": "https://www.sinj.df.gov.br/sinj/Norma/dd13897d3d894936940fbd58e2161541/Decreto_48117_30_12_2025.html",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia do Evangélico",
+   "kind": "feriado",
+   "rule": "11-30",
+   "from": null,
+   "to": null,
+   "law": "Lei distrital nº 963/1995",
+   "note": null,
+   "source": {
+    "citation": "Lei distrital nº 963, de 04/12/1995",
+    "url": "https://www.sinj.df.gov.br/sinj/Norma/48922/Lei_963_1995.html",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Corpus Christi 2020–2025: decretos do GDF o trataram como ponto facultativo (2023 lido; 2024–2025 por resumo de busca). Não incluído nesses anos."
+ ],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional na mesma data (ex.: Sexta-feira da Paixão, Finados, 12 de outubro) não são duplicados."
+ ]
+}

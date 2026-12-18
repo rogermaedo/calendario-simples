@@ -1,0 +1,46 @@
+{
+ "id": "4106902",
+ "scope": "municipal",
+ "uf": "PR",
+ "name": "Curitiba",
+ "jurisdiction": "Curitiba (PR)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 3.015/1967",
+   "note": null,
+   "source": {
+    "citation": "Lei Municipal de Curitiba nº 3.015, de 24/08/1967, conforme Decreto Municipal nº 95/2024",
+    "url": "https://mid.curitiba.pr.gov.br/2024/00429306.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Luz dos Pinhais",
+   "kind": "feriado",
+   "rule": "09-08",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 3.015/1967",
+   "note": "Padroeira de Curitiba.",
+   "source": {
+    "citation": "Lei Municipal de Curitiba nº 3.015, de 24/08/1967, conforme Decreto Municipal nº 95/2024",
+    "url": "https://mid.curitiba.pr.gov.br/2024/00429306.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Consciência Negra 2013–2023: lei municipal 14.224/2013 suspensa pelo TJ-PR (fonte secundária); não incluído."
+ ],
+ "notes": [
+  "Feriados municipais que apenas repetem um feriado nacional na mesma data (Finados, Sexta-feira da Paixão) não são duplicados."
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "3205309",
+ "scope": "municipal",
+ "uf": "ES",
+ "name": "Vitória",
+ "jurisdiction": "Vitória (ES)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 1.732/1967",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Vitória nº 1.732, de 31/03/1967, art. 1º",
+    "url": "https://camarasempapel.cmv.es.gov.br/Arquivo/Documents/legislacao/html/L17321967.html",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Vitória",
+   "kind": "feriado",
+   "rule": "09-08",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 1.732/1967",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Vitória nº 1.732, de 31/03/1967, art. 1º; Ato Normativo TJES nº 176/2026",
+    "url": "https://camarasempapel.cmv.es.gov.br/Arquivo/Documents/legislacao/html/L17321967.html",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "N. Sra. da Penha municipal: coincide com o feriado estadual desde 2020 (não duplicado); regra anterior a 2020 não confirmada.",
+  "2021: antecipações (PL 57/2021) não confirmadas oficialmente."
+ ],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional (ou estadual) na mesma data não são duplicados."
+ ]
+}

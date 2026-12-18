@@ -1,0 +1,29 @@
+{
+ "id": "CE",
+ "scope": "estadual",
+ "uf": "CE",
+ "name": "Ceará",
+ "jurisdiction": "Ceará (CE)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Data Magna do Ceará",
+   "kind": "feriado",
+   "rule": "03-25",
+   "from": 2012,
+   "to": null,
+   "law": "Constituição do Estado do Ceará, art. 18, parágrafo único",
+   "note": "Abolição da escravatura no Ceará.",
+   "source": {
+    "citation": "Constituição do Estado do Ceará, art. 18, parágrafo único (EC nº 73, de 01/12/2011)",
+    "url": "https://portal.tjce.jus.br/uploads/2022/09/Constituicao_do_Estado_do_Ceara_Atualizada_ate_emenda_94_de_17_de_dezembro_de_2018.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "19 de março (São José) é ponto facultativo estadual por decreto anual, não feriado estadual."
+ ],
+ "notes": []
+}

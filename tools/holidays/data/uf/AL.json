@@ -1,0 +1,90 @@
+{
+ "id": "AL",
+ "scope": "estadual",
+ "uf": "AL",
+ "name": "Alagoas",
+ "jurisdiction": "Alagoas (AL)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "São João",
+   "kind": "feriado",
+   "rule": "06-24",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 5.508/1993",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual AL nº 5.508, de 07/07/1993; Decreto estadual nº 106.093/2025",
+    "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/51246",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "São Pedro",
+   "kind": "feriado",
+   "rule": "06-29",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 5.509/1993",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual AL nº 5.509, de 07/07/1993; Decreto estadual nº 106.093/2025",
+    "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/51246",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Emancipação Política de Alagoas",
+   "kind": "feriado",
+   "rule": "09-16",
+   "from": null,
+   "to": null,
+   "law": "Decreto estadual nº 106.093/2025",
+   "note": null,
+   "source": {
+    "citation": "Decreto estadual AL nº 106.093, de 29/12/2025 (calendário de 2026)",
+    "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/51246",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Zumbi dos Palmares",
+   "kind": "feriado",
+   "rule": "11-20",
+   "from": 1995,
+   "to": 2023,
+   "law": "Lei estadual nº 5.724/1995",
+   "note": "A partir de 2024 coincide com o feriado nacional.",
+   "source": {
+    "citation": "Lei estadual AL nº 5.724, de 01/08/1995, citada no Decreto estadual nº 106.093/2025",
+    "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/51246",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia do Evangélico",
+   "kind": "feriado",
+   "rule": "11-30",
+   "from": 2013,
+   "to": null,
+   "law": "Lei estadual nº 7.530/2013",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual AL nº 7.530, de 08/08/2013; Decreto estadual nº 106.093/2025",
+    "url": "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/51246",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Base legal do feriado de 16/09 não localizada (classificado como feriado estadual nos decretos anuais).",
+  "Liminar do TRT-19 (fonte não aberta) indicaria que 24/06 e 29/06 não são feriado para a iniciativa privada."
+ ],
+ "notes": []
+}

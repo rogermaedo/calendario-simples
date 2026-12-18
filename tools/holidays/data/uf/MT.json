@@ -1,0 +1,29 @@
+{
+ "id": "MT",
+ "scope": "estadual",
+ "uf": "MT",
+ "name": "Mato Grosso",
+ "jurisdiction": "Mato Grosso (MT)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Dia da Consciência Negra",
+   "kind": "feriado",
+   "rule": "11-20",
+   "from": null,
+   "to": 2023,
+   "law": "Lei estadual nº 7.879/2002",
+   "note": "A partir de 2024 coincide com o feriado nacional.",
+   "source": {
+    "citation": "Lei estadual MT nº 7.879, de 27/12/2002; Decreto estadual nº 631/2023 (calendário de 2024)",
+    "url": "https://www.saude.mt.gov.br/storage/old/files/631-[30890-221223-SES-MT].pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": [
+  "A partir de 2024 o 20 de novembro é feriado nacional; a lei estadual não é exibida em duplicidade."
+ ]
+}

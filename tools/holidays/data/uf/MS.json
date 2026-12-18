@@ -1,0 +1,29 @@
+{
+ "id": "MS",
+ "scope": "estadual",
+ "uf": "MS",
+ "name": "Mato Grosso do Sul",
+ "jurisdiction": "Mato Grosso do Sul (MS)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Criação do Estado",
+   "kind": "feriado",
+   "rule": "10-11",
+   "from": null,
+   "to": null,
+   "law": "Decretos estaduais anuais",
+   "note": null,
+   "source": {
+    "citation": "Decreto 'E' nº 46/2025 (calendário de 2026) e Decreto 'E' nº 2/2025 do Governo de Mato Grosso do Sul",
+    "url": "https://agenciadenoticias.ms.gov.br/wp-content/uploads/2025/11/Lista-feriados.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Número da lei estadual que institui o feriado de 11/10 não localizado (data confirmada nos decretos oficiais)."
+ ],
+ "notes": []
+}

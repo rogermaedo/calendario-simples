@@ -1,0 +1,27 @@
+{
+ "id": "RS",
+ "scope": "estadual",
+ "uf": "RS",
+ "name": "Rio Grande do Sul",
+ "jurisdiction": "Rio Grande do Sul (RS)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Revolução Farroupilha (Data Magna)",
+   "kind": "feriado",
+   "rule": "09-20",
+   "from": null,
+   "to": null,
+   "law": "Constituição do Estado do RS, art. 6º, parágrafo único",
+   "note": null,
+   "source": {
+    "citation": "Constituição do Estado do Rio Grande do Sul, art. 6º, parágrafo único (EC nº 11/1995); Lei federal nº 9.093/1995, art. 1º, II; Decreto RS nº 55.744/2021",
+    "url": "https://estado.rs.gov.br/upload/arquivos/decreto-55744-28jan2021.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

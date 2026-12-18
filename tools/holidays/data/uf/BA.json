@@ -1,0 +1,27 @@
+{
+ "id": "BA",
+ "scope": "estadual",
+ "uf": "BA",
+ "name": "Bahia",
+ "jurisdiction": "Bahia (BA)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Independência da Bahia",
+   "kind": "feriado",
+   "rule": "07-02",
+   "from": null,
+   "to": null,
+   "law": "Constituição do Estado da Bahia, art. 6º, § 3º",
+   "note": null,
+   "source": {
+    "citation": "Constituição do Estado da Bahia (1989), art. 6º, § 3º",
+    "url": "https://www.tjba.jus.br/primeiravice/wp-content/uploads/2018/02/constituicaoestadualbahia.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

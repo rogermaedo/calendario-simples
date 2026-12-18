@@ -1,0 +1,46 @@
+{
+ "id": "4205407",
+ "scope": "municipal",
+ "uf": "SC",
+ "name": "Florianópolis",
+ "jurisdiction": "Florianópolis (SC)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Aniversário de Florianópolis",
+   "kind": "feriado",
+   "rule": "03-23",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 832/1967",
+   "note": null,
+   "source": {
+    "citation": "Lei Municipal de Florianópolis nº 832, de 27/06/1967, art. 2º; lista de feriados locais do TJSC",
+    "url": "https://www.tjsc.jus.br/documents/10181/11662/Feriados+locais/c816f00c-66e6-4a40-0c5c-3e4b61a7be41",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 832/1967",
+   "note": null,
+   "source": {
+    "citation": "Lei Municipal de Florianópolis nº 832/1967, art. 2º; confirmado como feriado pela Prefeitura",
+    "url": "https://www.pmf.sc.gov.br/noticias/index.php?pagina=notpagina&noti=24726",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Consciência Negra 2010–2023 (Lei municipal 8.046/2009): vigência não confirmada em fonte oficial; não incluído."
+ ],
+ "notes": [
+  "Feriados municipais que apenas repetem um feriado nacional na mesma data (Finados, Sexta-feira da Paixão) não são duplicados."
+ ]
+}

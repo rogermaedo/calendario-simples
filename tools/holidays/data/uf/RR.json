@@ -1,0 +1,27 @@
+{
+ "id": "RR",
+ "scope": "estadual",
+ "uf": "RR",
+ "name": "Roraima",
+ "jurisdiction": "Roraima (RR)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Aniversário de Roraima (Data Magna)",
+   "kind": "feriado",
+   "rule": "10-05",
+   "from": 1992,
+   "to": null,
+   "law": "Constituição do Estado de Roraima, art. 9º",
+   "note": null,
+   "source": {
+    "citation": "Constituição do Estado de Roraima (1991), art. 9º",
+    "url": "https://sapl.al.rr.leg.br/media/sapl/public/normajuridica/1991/3912/constituicao_estadual_do_estado_de_roraima.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

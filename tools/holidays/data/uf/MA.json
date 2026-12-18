@@ -1,0 +1,74 @@
+{
+ "id": "MA",
+ "scope": "estadual",
+ "uf": "MA",
+ "name": "Maranhão",
+ "jurisdiction": "Maranhão (MA)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Adesão do Maranhão à Independência",
+   "kind": "feriado",
+   "rule": "07-28",
+   "from": null,
+   "to": 2019,
+   "law": "Lei estadual nº 2.457/1964",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual MA nº 2.457, de 02/10/1964 (data magna)",
+    "url": "https://novogerenciador.tjma.jus.br/storage/portalweb/medida_provisoria_313_08_05_2020_26052020_1240.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Adesão do Maranhão à Independência",
+   "kind": "feriado",
+   "rule": "07-28",
+   "from": 2021,
+   "to": null,
+   "law": "Lei estadual nº 2.457/1964",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual MA nº 2.457, de 02/10/1964 (data magna)",
+    "url": "https://novogerenciador.tjma.jus.br/storage/portalweb/medida_provisoria_313_08_05_2020_26052020_1240.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Adesão do Maranhão à Independência (antecipado)",
+   "kind": "feriado",
+   "rule": "2020-05-15",
+   "from": null,
+   "to": null,
+   "law": "Medida Provisória estadual nº 313/2020",
+   "note": "Feriado de 28/07/2020 antecipado (pandemia).",
+   "source": {
+    "citation": "Medida Provisória estadual MA nº 313, de 08/05/2020, art. 1º",
+    "url": "https://novogerenciador.tjma.jus.br/storage/portalweb/medida_provisoria_313_08_05_2020_26052020_1240.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": 2024,
+   "to": null,
+   "law": "Lei estadual nº 11.539/2021",
+   "note": "Lei suspensa pelo TJMA entre 2022 e 2023; ADI julgada improcedente em 2024.",
+   "source": {
+    "citation": "Lei estadual MA nº 11.539/2021, validada pelo STF no ARE 1549615",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-criacao-de-feriado-de-corpus-christi-no-estado-do-rio-de-janeiro/",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Corpus Christi estadual: sinais divergentes na observância de 2026 pelo governo estadual."
+ ],
+ "notes": []
+}

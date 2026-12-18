@@ -1,0 +1,75 @@
+{
+ "id": "2800308",
+ "scope": "municipal",
+ "uf": "SE",
+ "name": "Aracaju",
+ "jurisdiction": "Aracaju (SE)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Emancipação Política de Aracaju",
+   "kind": "feriado",
+   "rule": "03-17",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal",
+   "note": null,
+   "source": {
+    "citation": "Calendário 2026 do HU-UFS/Ebserh (Boletim de Serviço nº 464/2026), feriado municipal",
+    "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-nordeste/hu-ufs/acesso-a-informacao/boletim-de-servico/2026/boletim-servico-no-464-de-15-de-janeiro-de-2026.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 3.805/2009",
+   "note": null,
+   "source": {
+    "citation": "Calendário 2026 do HU-UFS/Ebserh (Boletim de Serviço nº 464/2026); Lei municipal nº 3.805/2009",
+    "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-nordeste/hu-ufs/acesso-a-informacao/boletim-de-servico/2026/boletim-servico-no-464-de-15-de-janeiro-de-2026.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "São João",
+   "kind": "feriado",
+   "rule": "06-24",
+   "from": 2010,
+   "to": null,
+   "law": "Lei municipal nº 3.805/2009",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Aracaju nº 3.805, de 03/12/2009; calendário 2026 do HU-UFS/Ebserh",
+    "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-nordeste/hu-ufs/acesso-a-informacao/boletim-de-servico/2026/boletim-servico-no-464-de-15-de-janeiro-de-2026.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Conceição",
+   "kind": "feriado",
+   "rule": "12-08",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal",
+   "note": "Padroeira de Aracaju.",
+   "source": {
+    "citation": "Calendário 2026 do HU-UFS/Ebserh (Boletim de Serviço nº 464/2026), feriado municipal",
+    "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-nordeste/hu-ufs/acesso-a-informacao/boletim-de-servico/2026/boletim-servico-no-464-de-15-de-janeiro-de-2026.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Números das leis municipais não confirmados no texto; datas e classificação confirmadas em documento oficial federal.",
+  "2020: São João antecipado para 25/05 (Lei 5.310/2020, fonte secundária)."
+ ],
+ "notes": []
+}

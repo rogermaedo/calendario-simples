@@ -1,0 +1,11 @@
+# Calendário Simples — gerado por tools/holidays/holidays.py a partir de tools/holidays/data. Não editar.
+@jurisdiction	Fortaleza (CE)
+F	03-19	2004	-	São José	Lei municipal nº 8.796/2003	-
+C	04-13	1994	-	Aniversário de Fortaleza	Lei municipal nº 7.535/1994	Data cívica; não é feriado (exceto em 2026).
+F	08-15	2004	2019	Nossa Senhora da Assunção	Lei municipal nº 8.796/2003	Padroeira de Fortaleza.
+F	08-15	2021	-	Nossa Senhora da Assunção	Lei municipal nº 8.796/2003	Padroeira de Fortaleza.
+F	E+60	2004	2019	Corpus Christi	Lei municipal nº 8.796/2003	-
+F	E+60	2021	-	Corpus Christi	Lei municipal nº 8.796/2003	-
+F	2020-05-27	-	-	Nossa Senhora da Assunção (antecipado)	Lei municipal nº 11.005/2020	Feriado de 15/08/2020 antecipado (pandemia).
+F	2020-05-28	-	-	Corpus Christi (antecipado)	Lei municipal nº 11.005/2020	Feriado de Corpus Christi de 2020 antecipado (pandemia).
+F	2026-04-13	-	-	Tricentenário de Fortaleza	Lei municipal nº 11.649/2026	Feriado excepcional, somente em 2026.

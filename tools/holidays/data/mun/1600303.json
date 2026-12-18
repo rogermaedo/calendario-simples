@@ -1,0 +1,60 @@
+{
+ "id": "1600303",
+ "scope": "municipal",
+ "uf": "AP",
+ "name": "Macapá",
+ "jurisdiction": "Macapá (AP)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Aniversário de Macapá",
+   "kind": "feriado",
+   "rule": "02-04",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal",
+   "note": null,
+   "source": {
+    "citation": "Portaria SJAP-Diref nº 2/2025 (Justiça Federal no Amapá) e Prefeitura de Macapá",
+    "url": "https://trf1.jus.br/sjap/conteudo/SEI_22055239_Portaria_SJAP_Diref_2.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal",
+   "note": null,
+   "source": {
+    "citation": "Prefeitura de Macapá — feriado municipal de Corpus Christi",
+    "url": "https://agencia.macapa.ap.gov.br/wp-json/wp/v2/posts?slug=confira-o-que-abre-e-fecha-na-prefeitura-de-macapa-no-feriado-de-corpus-christi&_fields=date,link,content",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Conceição",
+   "kind": "feriado",
+   "rule": "12-08",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 128/1980",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Macapá nº 128/1980, citada pela Prefeitura",
+    "url": "https://agencia.macapa.ap.gov.br/wp-json/wp/v2/posts?slug=prefeitura-decreta-feriado-de-nossa-senhora-da-conceicao-nesta-segunda-feira-8-veja-como-funcionara-o-atendimento-publico&_fields=date,link,content",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "Textos das leis municipais não consultados (portal da Câmara inacessível).",
+  "Dia do Evangélico e terça de Carnaval: decretos anuais, sem lei municipal; não incluídos."
+ ],
+ "notes": []
+}

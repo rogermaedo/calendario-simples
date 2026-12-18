@@ -1,0 +1,1047 @@
+{
+ "id": "BR",
+ "scope": "nacional",
+ "jurisdiction": "Brasil",
+ "status": "data",
+ "reviewed": "2026-12-17",
+ "coverage": [
+  2020,
+  2035
+ ],
+ "federalOptionalYears": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "notes": [
+  "Pontos facultativos federais valem para a administração pública federal e dependem de portaria anual do Ministério da Gestão e da Inovação em Serviços Públicos (antes, Ministério da Economia).",
+  "Textos das portarias lidos nas cópias do DOU do Sigepe Legis (legis.sigepe.gov.br); o portal in.gov.br bloqueia acesso automatizado.",
+  "Portaria de 2027 não publicada até 2026-12-17."
+ ],
+ "holidays": [
+  {
+   "name": "Confraternização Universal",
+   "kind": "feriado",
+   "rule": "01-01",
+   "from": null,
+   "to": null,
+   "law": "Lei nº 662/1949 (red. Lei nº 10.607/2002)",
+   "note": null,
+   "source": {
+    "citation": "Lei nº 662, de 6 de abril de 1949, art. 1º, com redação dada pela Lei nº 10.607, de 19 de dezembro de 2002",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Paixão de Cristo",
+   "kind": "feriado",
+   "rule": "E-2",
+   "from": null,
+   "to": null,
+   "law": "Lei nº 9.093/1995, art. 2º; portarias federais anuais",
+   "note": "A Lei nº 9.093/1995 inclui a Sexta-feira da Paixão entre os feriados religiosos; as portarias federais a listam como feriado nacional.",
+   "source": {
+    "citation": "Lei nº 9.093, de 12 de setembro de 1995, art. 2º; listada como feriado nacional nas portarias federais anuais (2020–2026)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Tiradentes",
+   "kind": "feriado",
+   "rule": "04-21",
+   "from": null,
+   "to": null,
+   "law": "Lei nº 662/1949 (red. Lei nº 10.607/2002)",
+   "note": null,
+   "source": {
+    "citation": "Lei nº 662/1949, art. 1º, com redação dada pela Lei nº 10.607/2002",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10607.htm",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia Mundial do Trabalho",
+   "kind": "feriado",
+   "rule": "05-01",
+   "from": null,
+   "to": null,
+   "law": "Lei nº 662/1949 (red. Lei nº 10.607/2002)",
+   "note": null,
+   "source": {
+    "citation": "Lei nº 662/1949, art. 1º, com redação dada pela Lei nº 10.607/2002",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Independência do Brasil",
+   "kind": "feriado",
+   "rule": "09-07",
+   "from": null,
+   "to": null,
+   "law": "Lei nº 662/1949 (red. Lei nº 10.607/2002)",
+   "note": null,
+   "source": {
+    "citation": "Lei nº 662/1949, art. 1º, com redação dada pela Lei nº 10.607/2002",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora Aparecida",
+   "kind": "feriado",
+   "rule": "10-12",
+   "from": null,
+   "to": null,
+   "law": "Lei nº 6.802/1980",
+   "note": null,
+   "source": {
+    "citation": "Lei nº 6.802, de 30 de junho de 1980, art. 1º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Finados",
+   "kind": "feriado",
+   "rule": "11-02",
+   "from": null,
+   "to": null,
+   "law": "Lei nº 662/1949 (red. Lei nº 10.607/2002)",
+   "note": null,
+   "source": {
+    "citation": "Lei nº 662/1949, art. 1º, com redação dada pela Lei nº 10.607/2002",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Proclamação da República",
+   "kind": "feriado",
+   "rule": "11-15",
+   "from": null,
+   "to": null,
+   "law": "Lei nº 662/1949 (red. Lei nº 10.607/2002)",
+   "note": null,
+   "source": {
+    "citation": "Lei nº 662/1949, art. 1º, com redação dada pela Lei nº 10.607/2002",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia Nacional de Zumbi e da Consciência Negra",
+   "kind": "feriado",
+   "rule": "11-20",
+   "from": 2024,
+   "to": null,
+   "law": "Lei nº 14.759/2023",
+   "note": null,
+   "source": {
+    "citation": "Lei nº 14.759, de 21 de dezembro de 2023, art. 1º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Natal",
+   "kind": "feriado",
+   "rule": "12-25",
+   "from": null,
+   "to": null,
+   "law": "Lei nº 662/1949 (red. Lei nº 10.607/2002)",
+   "note": null,
+   "source": {
+    "citation": "Lei nº 662/1949, art. 1º, com redação dada pela Lei nº 10.607/2002",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2020-02-24",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020",
+   "note": null,
+   "source": {
+    "citation": "Portaria nº 679, de 30 de dezembro de 2019 (Ministério da Economia), alterada pela Portaria nº 362, de 27 de outubro de 2020",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0002888483-ALPDF%2F2020",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2020-02-25",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020",
+   "note": null,
+   "source": {
+    "citation": "Portaria nº 679, de 30 de dezembro de 2019 (Ministério da Economia), alterada pela Portaria nº 362, de 27 de outubro de 2020",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0002888483-ALPDF%2F2020",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Quarta-feira de Cinzas",
+   "kind": "ponto_facultativo",
+   "rule": "2020-02-26",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020",
+   "note": "Até as 14 horas.",
+   "source": {
+    "citation": "Portaria nº 679, de 30 de dezembro de 2019 (Ministério da Economia), alterada pela Portaria nº 362, de 27 de outubro de 2020",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0002888483-ALPDF%2F2020",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "ponto_facultativo",
+   "rule": "2020-06-11",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020",
+   "note": null,
+   "source": {
+    "citation": "Portaria nº 679, de 30 de dezembro de 2019 (Ministério da Economia), alterada pela Portaria nº 362, de 27 de outubro de 2020",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0002888483-ALPDF%2F2020",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia do Servidor Público",
+   "kind": "ponto_facultativo",
+   "rule": "2020-10-30",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020",
+   "note": "Comemoração transferida de 28/10 pela Portaria ME nº 362/2020.",
+   "source": {
+    "citation": "Portaria nº 679, de 30 de dezembro de 2019 (Ministério da Economia), alterada pela Portaria nº 362, de 27 de outubro de 2020",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0002888483-ALPDF%2F2020",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Véspera de Natal",
+   "kind": "ponto_facultativo",
+   "rule": "2020-12-24",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020",
+   "note": "Após as 14 horas.",
+   "source": {
+    "citation": "Portaria nº 679, de 30 de dezembro de 2019 (Ministério da Economia), alterada pela Portaria nº 362, de 27 de outubro de 2020",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0002888483-ALPDF%2F2020",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Véspera de Ano Novo",
+   "kind": "ponto_facultativo",
+   "rule": "2020-12-31",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 679/2019, alterada pela Portaria ME nº 362/2020",
+   "note": "Após as 14 horas.",
+   "source": {
+    "citation": "Portaria nº 679, de 30 de dezembro de 2019 (Ministério da Economia), alterada pela Portaria nº 362, de 27 de outubro de 2020",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0002888483-ALPDF%2F2020",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2021-02-15",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 430/2020 e alterações",
+   "note": null,
+   "source": {
+    "citation": "Portaria nº 430, de 30 de dezembro de 2020 (Ministério da Economia), alterada pelas Portarias ME nº 3.776/2021, nº 6.146/2021 e nº 11.923/2021",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0004413717-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2021-02-16",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 430/2020 e alterações",
+   "note": null,
+   "source": {
+    "citation": "Portaria nº 430, de 30 de dezembro de 2020 (Ministério da Economia), alterada pelas Portarias ME nº 3.776/2021, nº 6.146/2021 e nº 11.923/2021",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0004413717-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Quarta-feira de Cinzas",
+   "kind": "ponto_facultativo",
+   "rule": "2021-02-17",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 430/2020 e alterações",
+   "note": "Até as 14 horas.",
+   "source": {
+    "citation": "Portaria nº 430, de 30 de dezembro de 2020 (Ministério da Economia), alterada pelas Portarias ME nº 3.776/2021, nº 6.146/2021 e nº 11.923/2021",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0004413717-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2021-04-01",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 430/2020 e alterações",
+   "note": "Incluído pela Portaria ME nº 3.776/2021.",
+   "source": {
+    "citation": "Portaria nº 430, de 30 de dezembro de 2020 (Ministério da Economia), alterada pelas Portarias ME nº 3.776/2021, nº 6.146/2021 e nº 11.923/2021",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0004413717-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "ponto_facultativo",
+   "rule": "2021-06-03",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 430/2020 e alterações",
+   "note": null,
+   "source": {
+    "citation": "Portaria nº 430, de 30 de dezembro de 2020 (Ministério da Economia), alterada pelas Portarias ME nº 3.776/2021, nº 6.146/2021 e nº 11.923/2021",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0004413717-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2021-06-04",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 430/2020 e alterações",
+   "note": "Incluído pela Portaria ME nº 6.146/2021.",
+   "source": {
+    "citation": "Portaria nº 430, de 30 de dezembro de 2020 (Ministério da Economia), alterada pelas Portarias ME nº 3.776/2021, nº 6.146/2021 e nº 11.923/2021",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0004413717-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2021-10-11",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 430/2020 e alterações",
+   "note": "Incluído pela Portaria ME nº 11.923/2021.",
+   "source": {
+    "citation": "Portaria nº 430, de 30 de dezembro de 2020 (Ministério da Economia), alterada pelas Portarias ME nº 3.776/2021, nº 6.146/2021 e nº 11.923/2021",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0004413717-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia do Servidor Público",
+   "kind": "ponto_facultativo",
+   "rule": "2021-11-01",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 430/2020 e alterações",
+   "note": "Comemoração do dia 28/10 transferida para 1º/11.",
+   "source": {
+    "citation": "Portaria nº 430, de 30 de dezembro de 2020 (Ministério da Economia), alterada pelas Portarias ME nº 3.776/2021, nº 6.146/2021 e nº 11.923/2021",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0004413717-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Véspera de Natal",
+   "kind": "ponto_facultativo",
+   "rule": "2021-12-24",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 430/2020 e alterações",
+   "note": "Após as 14 horas.",
+   "source": {
+    "citation": "Portaria nº 430, de 30 de dezembro de 2020 (Ministério da Economia), alterada pelas Portarias ME nº 3.776/2021, nº 6.146/2021 e nº 11.923/2021",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0004413717-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Véspera de Ano Novo",
+   "kind": "ponto_facultativo",
+   "rule": "2021-12-31",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 430/2020 e alterações",
+   "note": "Após as 14 horas.",
+   "source": {
+    "citation": "Portaria nº 430, de 30 de dezembro de 2020 (Ministério da Economia), alterada pelas Portarias ME nº 3.776/2021, nº 6.146/2021 e nº 11.923/2021",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0004413717-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2022-02-28",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 14.817/2021 e alterações",
+   "note": null,
+   "source": {
+    "citation": "Portaria ME nº 14.817, de 20 de dezembro de 2021, alterada pelas Portarias ME nº 3.413/2022, nº 5.407/2022 e nº 9.796/2022",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0006641745-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2022-03-01",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 14.817/2021 e alterações",
+   "note": null,
+   "source": {
+    "citation": "Portaria ME nº 14.817, de 20 de dezembro de 2021, alterada pelas Portarias ME nº 3.413/2022, nº 5.407/2022 e nº 9.796/2022",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0006641745-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Quarta-feira de Cinzas",
+   "kind": "ponto_facultativo",
+   "rule": "2022-03-02",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 14.817/2021 e alterações",
+   "note": "Até as 14 horas.",
+   "source": {
+    "citation": "Portaria ME nº 14.817, de 20 de dezembro de 2021, alterada pelas Portarias ME nº 3.413/2022, nº 5.407/2022 e nº 9.796/2022",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0006641745-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2022-04-22",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 14.817/2021 e alterações",
+   "note": "Incluído pela Portaria ME nº 3.413/2022.",
+   "source": {
+    "citation": "Portaria ME nº 14.817, de 20 de dezembro de 2021, alterada pelas Portarias ME nº 3.413/2022, nº 5.407/2022 e nº 9.796/2022",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0006641745-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "ponto_facultativo",
+   "rule": "2022-06-16",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 14.817/2021 e alterações",
+   "note": null,
+   "source": {
+    "citation": "Portaria ME nº 14.817, de 20 de dezembro de 2021, alterada pelas Portarias ME nº 3.413/2022, nº 5.407/2022 e nº 9.796/2022",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0006641745-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2022-06-17",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 14.817/2021 e alterações",
+   "note": "Incluído pela Portaria ME nº 5.407/2022.",
+   "source": {
+    "citation": "Portaria ME nº 14.817, de 20 de dezembro de 2021, alterada pelas Portarias ME nº 3.413/2022, nº 5.407/2022 e nº 9.796/2022",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0006641745-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia do Servidor Público",
+   "kind": "ponto_facultativo",
+   "rule": "2022-10-28",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 14.817/2021 e alterações",
+   "note": null,
+   "source": {
+    "citation": "Portaria ME nº 14.817, de 20 de dezembro de 2021, alterada pelas Portarias ME nº 3.413/2022, nº 5.407/2022 e nº 9.796/2022",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0006641745-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2022-11-14",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 14.817/2021 e alterações",
+   "note": "Incluído pela Portaria ME nº 9.796/2022.",
+   "source": {
+    "citation": "Portaria ME nº 14.817, de 20 de dezembro de 2021, alterada pelas Portarias ME nº 3.413/2022, nº 5.407/2022 e nº 9.796/2022",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0006641745-ALPDF%2F2021",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2023-02-20",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 11.090/2022 e alterações",
+   "note": null,
+   "source": {
+    "citation": "Portaria ME nº 11.090, de 27 de dezembro de 2022, alterada pelas Portarias MGI nº 2.386/2023 e nº 6.142/2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0012165266-ALPDF%2F2022",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2023-02-21",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 11.090/2022 e alterações",
+   "note": null,
+   "source": {
+    "citation": "Portaria ME nº 11.090, de 27 de dezembro de 2022, alterada pelas Portarias MGI nº 2.386/2023 e nº 6.142/2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0012165266-ALPDF%2F2022",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Quarta-feira de Cinzas",
+   "kind": "ponto_facultativo",
+   "rule": "2023-02-22",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 11.090/2022 e alterações",
+   "note": "Até as 14 horas.",
+   "source": {
+    "citation": "Portaria ME nº 11.090, de 27 de dezembro de 2022, alterada pelas Portarias MGI nº 2.386/2023 e nº 6.142/2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0012165266-ALPDF%2F2022",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "ponto_facultativo",
+   "rule": "2023-06-08",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 11.090/2022 e alterações",
+   "note": null,
+   "source": {
+    "citation": "Portaria ME nº 11.090, de 27 de dezembro de 2022, alterada pelas Portarias MGI nº 2.386/2023 e nº 6.142/2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0012165266-ALPDF%2F2022",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2023-06-09",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 11.090/2022 e alterações",
+   "note": "Incluído pela Portaria MGI nº 2.386/2023.",
+   "source": {
+    "citation": "Portaria ME nº 11.090, de 27 de dezembro de 2022, alterada pelas Portarias MGI nº 2.386/2023 e nº 6.142/2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0012165266-ALPDF%2F2022",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2023-10-13",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 11.090/2022 e alterações",
+   "note": "Incluído pela Portaria MGI nº 6.142/2023.",
+   "source": {
+    "citation": "Portaria ME nº 11.090, de 27 de dezembro de 2022, alterada pelas Portarias MGI nº 2.386/2023 e nº 6.142/2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0012165266-ALPDF%2F2022",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia do Servidor Público",
+   "kind": "ponto_facultativo",
+   "rule": "2023-10-28",
+   "from": null,
+   "to": null,
+   "law": "Portaria ME nº 11.090/2022 e alterações",
+   "note": null,
+   "source": {
+    "citation": "Portaria ME nº 11.090, de 27 de dezembro de 2022, alterada pelas Portarias MGI nº 2.386/2023 e nº 6.142/2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0012165266-ALPDF%2F2022",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2024-02-12",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 8.617/2023",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 8.617, de 26 de dezembro de 2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0016284038-ALPDF%2F2023",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2024-02-13",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 8.617/2023",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 8.617, de 26 de dezembro de 2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0016284038-ALPDF%2F2023",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Quarta-feira de Cinzas",
+   "kind": "ponto_facultativo",
+   "rule": "2024-02-14",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 8.617/2023",
+   "note": "Até as 14 horas.",
+   "source": {
+    "citation": "Portaria MGI nº 8.617, de 26 de dezembro de 2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0016284038-ALPDF%2F2023",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "ponto_facultativo",
+   "rule": "2024-05-30",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 8.617/2023",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 8.617, de 26 de dezembro de 2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0016284038-ALPDF%2F2023",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2024-05-31",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 8.617/2023",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 8.617, de 26 de dezembro de 2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0016284038-ALPDF%2F2023",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia do Servidor Público federal",
+   "kind": "ponto_facultativo",
+   "rule": "2024-10-28",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 8.617/2023",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 8.617, de 26 de dezembro de 2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0016284038-ALPDF%2F2023",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Véspera de Natal",
+   "kind": "ponto_facultativo",
+   "rule": "2024-12-24",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 8.617/2023",
+   "note": "Após as 14 horas.",
+   "source": {
+    "citation": "Portaria MGI nº 8.617, de 26 de dezembro de 2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0016284038-ALPDF%2F2023",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Véspera de Ano Novo",
+   "kind": "ponto_facultativo",
+   "rule": "2024-12-31",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 8.617/2023",
+   "note": "Após as 14 horas.",
+   "source": {
+    "citation": "Portaria MGI nº 8.617, de 26 de dezembro de 2023",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0016284038-ALPDF%2F2023",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2025-03-03",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 9.783/2024 e alteração",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 9.783, de 27 de dezembro de 2024, alterada pela Portaria MGI nº 3.197, de 28 de abril de 2025",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0021274305-ALPDF%2F2024",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2025-03-04",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 9.783/2024 e alteração",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 9.783, de 27 de dezembro de 2024, alterada pela Portaria MGI nº 3.197, de 28 de abril de 2025",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0021274305-ALPDF%2F2024",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Quarta-feira de Cinzas",
+   "kind": "ponto_facultativo",
+   "rule": "2025-03-05",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 9.783/2024 e alteração",
+   "note": "Até as 14 horas.",
+   "source": {
+    "citation": "Portaria MGI nº 9.783, de 27 de dezembro de 2024, alterada pela Portaria MGI nº 3.197, de 28 de abril de 2025",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0021274305-ALPDF%2F2024",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2025-05-02",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 9.783/2024 e alteração",
+   "note": "Incluído pela Portaria MGI nº 3.197/2025; somente onde estado, DF ou município decretou ponto facultativo na mesma data.",
+   "source": {
+    "citation": "Portaria MGI nº 9.783, de 27 de dezembro de 2024, alterada pela Portaria MGI nº 3.197, de 28 de abril de 2025",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0021274305-ALPDF%2F2024",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "ponto_facultativo",
+   "rule": "2025-06-19",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 9.783/2024 e alteração",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 9.783, de 27 de dezembro de 2024, alterada pela Portaria MGI nº 3.197, de 28 de abril de 2025",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0021274305-ALPDF%2F2024",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2025-06-20",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 9.783/2024 e alteração",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 9.783, de 27 de dezembro de 2024, alterada pela Portaria MGI nº 3.197, de 28 de abril de 2025",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0021274305-ALPDF%2F2024",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia do Servidor Público federal",
+   "kind": "ponto_facultativo",
+   "rule": "2025-10-27",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 9.783/2024 e alteração",
+   "note": "Comemoração do dia 28/10 no dia 27.",
+   "source": {
+    "citation": "Portaria MGI nº 9.783, de 27 de dezembro de 2024, alterada pela Portaria MGI nº 3.197, de 28 de abril de 2025",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0021274305-ALPDF%2F2024",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Véspera de Natal",
+   "kind": "ponto_facultativo",
+   "rule": "2025-12-24",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 9.783/2024 e alteração",
+   "note": "Após as 13 horas.",
+   "source": {
+    "citation": "Portaria MGI nº 9.783, de 27 de dezembro de 2024, alterada pela Portaria MGI nº 3.197, de 28 de abril de 2025",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0021274305-ALPDF%2F2024",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Véspera de Ano Novo",
+   "kind": "ponto_facultativo",
+   "rule": "2025-12-31",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 9.783/2024 e alteração",
+   "note": "Após as 13 horas.",
+   "source": {
+    "citation": "Portaria MGI nº 9.783, de 27 de dezembro de 2024, alterada pela Portaria MGI nº 3.197, de 28 de abril de 2025",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0021274305-ALPDF%2F2024",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2026-02-16",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 11.460/2025 e alteração",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 11.460, de 29 de dezembro de 2025, alterada pela Portaria MGI nº 8.821, de 26 de outubro de 2026",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0026440285-ALPDF%2F2025",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Carnaval",
+   "kind": "ponto_facultativo",
+   "rule": "2026-02-17",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 11.460/2025 e alteração",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 11.460, de 29 de dezembro de 2025, alterada pela Portaria MGI nº 8.821, de 26 de outubro de 2026",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0026440285-ALPDF%2F2025",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Quarta-feira de Cinzas",
+   "kind": "ponto_facultativo",
+   "rule": "2026-02-18",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 11.460/2025 e alteração",
+   "note": "Até as 14 horas.",
+   "source": {
+    "citation": "Portaria MGI nº 11.460, de 29 de dezembro de 2025, alterada pela Portaria MGI nº 8.821, de 26 de outubro de 2026",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0026440285-ALPDF%2F2025",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2026-04-20",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 11.460/2025 e alteração",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 11.460, de 29 de dezembro de 2025, alterada pela Portaria MGI nº 8.821, de 26 de outubro de 2026",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0026440285-ALPDF%2F2025",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "ponto_facultativo",
+   "rule": "2026-06-04",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 11.460/2025 e alteração",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 11.460, de 29 de dezembro de 2025, alterada pela Portaria MGI nº 8.821, de 26 de outubro de 2026",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0026440285-ALPDF%2F2025",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Ponto facultativo",
+   "kind": "ponto_facultativo",
+   "rule": "2026-06-05",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 11.460/2025 e alteração",
+   "note": null,
+   "source": {
+    "citation": "Portaria MGI nº 11.460, de 29 de dezembro de 2025, alterada pela Portaria MGI nº 8.821, de 26 de outubro de 2026",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0026440285-ALPDF%2F2025",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia do Servidor Público federal",
+   "kind": "ponto_facultativo",
+   "rule": "2026-10-30",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 11.460/2025 e alteração",
+   "note": "Comemoração do dia 28/10 transferida para 30/10 pela Portaria MGI nº 8.821/2026.",
+   "source": {
+    "citation": "Portaria MGI nº 11.460, de 29 de dezembro de 2025, alterada pela Portaria MGI nº 8.821, de 26 de outubro de 2026",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0026440285-ALPDF%2F2025",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Véspera de Natal",
+   "kind": "ponto_facultativo",
+   "rule": "2026-12-24",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 11.460/2025 e alteração",
+   "note": "Após as 13 horas.",
+   "source": {
+    "citation": "Portaria MGI nº 11.460, de 29 de dezembro de 2025, alterada pela Portaria MGI nº 8.821, de 26 de outubro de 2026",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0026440285-ALPDF%2F2025",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Véspera de Ano Novo",
+   "kind": "ponto_facultativo",
+   "rule": "2026-12-31",
+   "from": null,
+   "to": null,
+   "law": "Portaria MGI nº 11.460/2025 e alteração",
+   "note": "Após as 13 horas.",
+   "source": {
+    "citation": "Portaria MGI nº 11.460, de 29 de dezembro de 2025, alterada pela Portaria MGI nº 8.821, de 26 de outubro de 2026",
+    "url": "https://legis.sigepe.gov.br/sigepe-bgp-ws-legis/legis-service/download/?id=0026440285-ALPDF%2F2025",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ]
+}

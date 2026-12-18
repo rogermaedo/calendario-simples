@@ -1,0 +1,27 @@
+{
+ "id": "ES",
+ "scope": "estadual",
+ "uf": "ES",
+ "name": "Espírito Santo",
+ "jurisdiction": "Espírito Santo (ES)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Nossa Senhora da Penha (Data Magna)",
+   "kind": "feriado",
+   "rule": "E+8",
+   "from": 2020,
+   "to": null,
+   "law": "Lei estadual nº 11.010/2019",
+   "note": "Segunda-feira, oitavo dia após o Domingo de Páscoa.",
+   "source": {
+    "citation": "Lei estadual ES nº 11.010, de 03/07/2019",
+    "url": "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI110102019.html",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

@@ -1,0 +1,27 @@
+{
+ "id": "PA",
+ "scope": "estadual",
+ "uf": "PA",
+ "name": "Pará",
+ "jurisdiction": "Pará (PA)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Adesão do Pará à Independência",
+   "kind": "feriado",
+   "rule": "08-15",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 5.999/1996",
+   "note": "Data magna do Estado.",
+   "source": {
+    "citation": "Lei estadual PA nº 5.999, de 10/09/1996, art. 1º",
+    "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei5999_1996_93239.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

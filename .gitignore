@@ -1,0 +1,13 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+*.keystore
+*.jks
+keystore.properties
+__pycache__/
+*.pyc
+tools/holidays/.cache/

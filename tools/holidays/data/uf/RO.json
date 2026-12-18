@@ -1,0 +1,75 @@
+{
+ "id": "RO",
+ "scope": "estadual",
+ "uf": "RO",
+ "name": "Rondônia",
+ "jurisdiction": "Rondônia (RO)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Criação do Estado de Rondônia (Data Magna)",
+   "kind": "feriado",
+   "rule": "01-04",
+   "from": 2011,
+   "to": 2023,
+   "law": "Lei estadual nº 2.291/2010",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual RO nº 2.291, de 22/04/2010",
+    "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/4958/4958_texto_integral.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Criação do Estado de Rondônia (transferido)",
+   "kind": "feriado",
+   "rule": "2024-01-02",
+   "from": null,
+   "to": null,
+   "law": "Decreto estadual (transferência)",
+   "note": "Feriado de 04/01/2024 transferido para 02/01/2024.",
+   "source": {
+    "citation": "Decreto municipal de Porto Velho nº 19.604/2023 (feriado estadual transferido de 04/01/2024)",
+    "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/4958/4958_texto_integral.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Criação do Estado de Rondônia (Data Magna)",
+   "kind": "feriado",
+   "rule": "01-04",
+   "from": 2025,
+   "to": null,
+   "law": "Lei estadual nº 2.291/2010",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual RO nº 2.291, de 22/04/2010; Decreto estadual nº 31.210/2026",
+    "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/4958/4958_texto_integral.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia do Evangélico",
+   "kind": "feriado",
+   "rule": "06-18",
+   "from": 2002,
+   "to": 2020,
+   "law": "Lei estadual nº 1.026/2001",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual RO nº 1.026, de 20/12/2001; declarada inconstitucional na ADI 3940 (DJe 03/07/2020)",
+    "url": "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2001/3003/3003_texto_integral.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "2022: transferência de 04/01 para 03/01 vista apenas em fonte secundária.",
+  "Dia do Comerciário (segunda de Carnaval, 2007–2016): natureza ambígua; fora da cobertura."
+ ],
+ "notes": []
+}

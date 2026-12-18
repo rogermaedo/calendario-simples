@@ -1,0 +1,27 @@
+{
+ "id": "PB",
+ "scope": "estadual",
+ "uf": "PB",
+ "name": "Paraíba",
+ "jurisdiction": "Paraíba (PB)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Fundação do Estado (Data Magna)",
+   "kind": "feriado",
+   "rule": "08-05",
+   "from": 2016,
+   "to": null,
+   "law": "Lei estadual nº 10.601/2015",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual PB nº 10.601, de 16/12/2015 (DOE-PB de 17/12/2015), art. 1º",
+    "url": "https://auniao.pb.gov.br/servicos/doe/2015/dezembro/diario-oficial-17-12-2015.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

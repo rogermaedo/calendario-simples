@@ -1,0 +1,91 @@
+{
+ "id": "1302603",
+ "scope": "municipal",
+ "uf": "AM",
+ "name": "Manaus",
+ "jurisdiction": "Manaus (AM)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Carnaval",
+   "kind": "feriado",
+   "rule": "E-47",
+   "from": 1999,
+   "to": null,
+   "law": "Lei municipal nº 448/1998",
+   "note": "Terça-feira de Carnaval.",
+   "source": {
+    "citation": "Lei municipal de Manaus nº 448, de 11/11/1998, art. 1º",
+    "url": "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/1998/3871/lei_n_448_de_11_nov_1998.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Quarta-feira de Cinzas",
+   "kind": "feriado",
+   "rule": "E-46",
+   "from": 1999,
+   "to": null,
+   "law": "Lei municipal nº 448/1998",
+   "note": "Feriado até as 12 horas.",
+   "source": {
+    "citation": "Lei municipal de Manaus nº 448/1998, art. 1º, parágrafo único; Lei nº 2.718/2020",
+    "url": "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/1998/3871/lei_n_448_de_11_nov_1998.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": 2006,
+   "to": null,
+   "law": "Lei municipal nº 970/2006",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Manaus nº 970, de 11/05/2006",
+    "url": "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2006/4308/lei_n_970_de_11_mai_2006.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Aniversário de Manaus",
+   "kind": "feriado",
+   "rule": "10-24",
+   "from": null,
+   "to": null,
+   "law": "Lei Orgânica do Município, art. 437, II",
+   "note": null,
+   "source": {
+    "citation": "Lei Orgânica do Município de Manaus, art. 437, II",
+    "url": "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2005/6591/loman_atualizada_ate_emenda_122_19a_leg.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Conceição",
+   "kind": "feriado",
+   "rule": "12-08",
+   "from": 1999,
+   "to": null,
+   "law": "Lei municipal nº 496/1999",
+   "note": "Padroeira de Manaus.",
+   "source": {
+    "citation": "Lei municipal de Manaus nº 496, de 05/10/1999",
+    "url": "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/1999/3932/lei_n_496_de_05_out_1999.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "2020–2021: leis autorizaram suspender feriados municipais (Covid); efeitos concretos não verificados."
+ ],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional (ou estadual) na mesma data não são duplicados."
+ ]
+}

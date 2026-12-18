@@ -1,0 +1,72 @@
+{
+ "id": "SP",
+ "scope": "estadual",
+ "uf": "SP",
+ "name": "São Paulo",
+ "jurisdiction": "São Paulo (SP)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Revolução Constitucionalista de 1932",
+   "kind": "feriado",
+   "rule": "07-09",
+   "from": null,
+   "to": 2019,
+   "law": "Lei estadual nº 9.497/1997",
+   "note": "Data magna do Estado.",
+   "source": {
+    "citation": "Lei estadual SP nº 9.497, de 05/03/1997",
+    "url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/compilacao-lei-9497-05.03.1997.html",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Revolução Constitucionalista de 1932",
+   "kind": "feriado",
+   "rule": "07-09",
+   "from": 2021,
+   "to": null,
+   "law": "Lei estadual nº 9.497/1997",
+   "note": "Data magna do Estado.",
+   "source": {
+    "citation": "Lei estadual SP nº 9.497, de 05/03/1997",
+    "url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/compilacao-lei-9497-05.03.1997.html",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Revolução Constitucionalista de 1932 (antecipado)",
+   "kind": "feriado",
+   "rule": "2020-05-25",
+   "from": null,
+   "to": null,
+   "law": "Lei estadual nº 17.264/2020",
+   "note": "Feriado de 9 de julho de 2020 antecipado (pandemia).",
+   "source": {
+    "citation": "Lei estadual SP nº 17.264, de 22/05/2020",
+    "url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/compilacao-lei-9497-05.03.1997.html",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia Estadual da Consciência Negra",
+   "kind": "feriado",
+   "rule": "11-20",
+   "from": 2023,
+   "to": 2023,
+   "law": "Lei estadual nº 17.746/2023",
+   "note": "A partir de 2024 coincide com o feriado nacional.",
+   "source": {
+    "citation": "Lei estadual SP nº 17.746, de 12/09/2023",
+    "url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2023/lei-17746-12.09.2023.html",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

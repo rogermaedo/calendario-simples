@@ -1,0 +1,74 @@
+{
+ "id": "2408102",
+ "scope": "municipal",
+ "uf": "RN",
+ "name": "Natal",
+ "jurisdiction": "Natal (RN)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Santos Reis",
+   "kind": "feriado",
+   "rule": "01-06",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 1.617/1967",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Natal nº 1.617, de 17/01/1967, art. 1º, a",
+    "url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1967/3397/lei01617-67.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Corpus Christi",
+   "kind": "feriado",
+   "rule": "E+60",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 1.617/1967",
+   "note": null,
+   "source": {
+    "citation": "Lei municipal de Natal nº 1.617, de 17/01/1967, art. 1º, c",
+    "url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1967/3397/lei01617-67.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Nossa Senhora da Apresentação",
+   "kind": "feriado",
+   "rule": "11-21",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 1.617/1967",
+   "note": "Padroeira de Natal.",
+   "source": {
+    "citation": "Lei municipal de Natal nº 1.617, de 17/01/1967, art. 1º, d",
+    "url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1967/3397/lei01617-67.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia da Consciência Negra",
+   "kind": "feriado",
+   "rule": "11-20",
+   "from": 2014,
+   "to": 2023,
+   "law": "Lei municipal nº 6.458/2014",
+   "note": "A partir de 2024 coincide com o feriado nacional.",
+   "source": {
+    "citation": "Lei municipal de Natal nº 6.458, de 28/04/2014",
+    "url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8503/lei06458-14.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": [
+  "Feriados locais que apenas repetem um feriado nacional (ou estadual) na mesma data não são duplicados."
+ ]
+}

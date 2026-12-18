@@ -1,0 +1,42 @@
+{
+ "id": "AM",
+ "scope": "estadual",
+ "uf": "AM",
+ "name": "Amazonas",
+ "jurisdiction": "Amazonas (AM)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Elevação do Amazonas a Província (Data Magna)",
+   "kind": "feriado",
+   "rule": "09-05",
+   "from": 1978,
+   "to": null,
+   "law": "Lei estadual nº 25/1977",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual AM nº 25, de 21/12/1977; Portaria MPF/PR-AM nº 7/2026; Calendário Judicial TJAM 2026",
+    "url": "https://www.tjam.jus.br/images/2026/CalendarioJudicial2026_alterado.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Dia da Consciência Negra",
+   "kind": "feriado",
+   "rule": "11-20",
+   "from": 2010,
+   "to": 2023,
+   "law": "Lei Promulgada estadual nº 84/2010",
+   "note": "A partir de 2024 coincide com o feriado nacional.",
+   "source": {
+    "citation": "Lei Promulgada AM nº 84, de 08/07/2010",
+    "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2010/2873/2873_texto_integral.pdf",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

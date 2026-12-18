@@ -1,0 +1,42 @@
+{
+ "id": "PE",
+ "scope": "estadual",
+ "uf": "PE",
+ "name": "Pernambuco",
+ "jurisdiction": "Pernambuco (PE)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Data Magna de Pernambuco",
+   "kind": "feriado",
+   "rule": "03-01>7",
+   "from": 2009,
+   "to": 2017,
+   "law": "Lei estadual nº 13.386/2007 (red. Lei nº 13.835/2009)",
+   "note": "Primeiro domingo de março.",
+   "source": {
+    "citation": "Lei estadual PE nº 13.386, de 24/12/2007, art. 1º, na redação da Lei nº 13.835/2009; revogada pela Lei nº 16.059/2017",
+    "url": "https://legis.alepe.pe.gov.br/texto.aspx?id=3767",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Revolução Pernambucana (Data Magna)",
+   "kind": "feriado",
+   "rule": "03-06",
+   "from": 2018,
+   "to": null,
+   "law": "Lei estadual nº 16.241/2017, art. 49",
+   "note": null,
+   "source": {
+    "citation": "Lei estadual PE nº 16.059/2017, consolidada na Lei nº 16.241, de 14/12/2017, art. 49",
+    "url": "https://legis.alepe.pe.gov.br/texto.aspx?id=34393",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [],
+ "notes": []
+}

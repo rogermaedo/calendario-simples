@@ -1,0 +1,45 @@
+{
+ "id": "5002704",
+ "scope": "municipal",
+ "uf": "MS",
+ "name": "Campo Grande",
+ "jurisdiction": "Campo Grande (MS)",
+ "status": "data",
+ "holidays": [
+  {
+   "name": "Santo Antônio",
+   "kind": "feriado",
+   "rule": "06-13",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal nº 3.901/2001",
+   "note": "Padroeiro de Campo Grande.",
+   "source": {
+    "citation": "Lei municipal de Campo Grande nº 3.901, de 29/10/2001",
+    "url": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/no-dia-do-padroeiro-missa-campal-reune-5-mil-fieis-na-praca-do-radio/",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  },
+  {
+   "name": "Aniversário de Campo Grande",
+   "kind": "feriado",
+   "rule": "08-26",
+   "from": null,
+   "to": null,
+   "law": "Lei municipal",
+   "note": null,
+   "source": {
+    "citation": "Prefeitura de Campo Grande — calendário de festividades (feriado municipal)",
+    "url": "https://www.campogrande.ms.gov.br/principais-festividades/",
+    "official": true
+   },
+   "verified": "2026-12-17"
+  }
+ ],
+ "unresolved": [
+  "2021 (e possivelmente 2022): feriados antecipados por lei municipal na pandemia; o app mostra as datas regulares.",
+  "Corpus Christi: tratado como ponto facultativo em fontes secundárias; não incluído."
+ ],
+ "notes": []
+}
