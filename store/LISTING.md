@@ -54,7 +54,7 @@ Código aberto: github.com/rogermaedo/calendario-simples
 
 - **Categoria:** Produtividade
 - **Tags:** calendário, feriados
-- **E-mail de contato:** o e-mail público do perfil de desenvolvedor
+- **E-mail de contato:** appsmaedodeam@gmail.com (público, para todos os apps)
 - **Site:** https://maedodeam.com.br
 - **Política de privacidade:** https://github.com/rogermaedo/calendario-simples/blob/main/PRIVACY_POLICY.md
 - **Países:** Brasil
