@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="18 18 72 72">
+  <!-- Mesmo desenho de app/src/main/res/drawable/ic_launcher_foreground.xml, na área visível do ícone adaptativo. -->
+  <rect x="18" y="18" width="72" height="72" fill="#FFFFFF"/>
+  <path fill="#C62828" d="M36,38h36a4,4 0,0 1,4 4v6h-44v-6a4,4 0,0 1,4 -4z"/>
+  <path fill="none" stroke="#1F1F1F" stroke-width="3" d="M36,38h36a4,4 0,0 1,4 4v28a4,4 0,0 1,-4 4h-36a4,4 0,0 1,-4 -4v-28a4,4 0,0 1,4 -4z"/>
+  <path fill="#1F1F1F" d="M42,33h4v9h-4z M62,33h4v9h-4z"/>
+  <path fill="#1F1F1F" d="M54,54m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"/>
+</svg>
