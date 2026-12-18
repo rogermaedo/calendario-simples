@@ -1,5 +1,6 @@
 package br.com.maedodeam.calendariosimples.ui
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -9,8 +10,11 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 import br.com.maedodeam.calendariosimples.holidays.DataMeta
 import br.com.maedodeam.calendariosimples.holidays.Locality
@@ -53,6 +57,7 @@ fun AboutScreen(versionName: String, meta: DataMeta?, localities: List<Locality>
                     "e não transmite dados pessoais. Não há anúncios, cadastro nem rastreamento. " +
                     "As preferências ficam somente neste aparelho.",
             )
+            PrivacyPolicyLink()
             VSpace(24)
         }
     }
@@ -62,6 +67,22 @@ private fun yearsText(years: Set<Int>): String {
     val sorted = years.sorted()
     val contiguous = sorted.last() - sorted.first() + 1 == sorted.size
     return if (contiguous && sorted.size > 1) "${sorted.first()} a ${sorted.last()}" else sorted.joinToString(", ")
+}
+
+/** Política publicada (exigida pela Google Play). Abre no navegador; o app continua sem acesso à internet. */
+const val PRIVACY_POLICY_URL = "https://github.com/rogermaedo/calendario-simples/blob/main/PRIVACY_POLICY.md"
+
+@Composable
+private fun PrivacyPolicyLink() {
+    val uriHandler = LocalUriHandler.current
+    Text(
+        "Política de privacidade completa",
+        style = MaterialTheme.typography.bodyMedium.copy(textDecoration = TextDecoration.Underline),
+        color = MaterialTheme.colorScheme.primary,
+        modifier = Modifier
+            .clickable(role = Role.Button) { runCatching { uriHandler.openUri(PRIVACY_POLICY_URL) } }
+            .padding(vertical = 12.dp),
+    )
 }
 
 @Composable
