@@ -101,4 +101,4 @@ Saídas:
 
 ## Licença
 
-Defina a licença antes de tornar o repositório público.
+[MIT](LICENSE). Os dados de feriados vêm de atos oficiais (leis e decretos), listados em [HOLIDAY_DATA_SOURCES.md](HOLIDAY_DATA_SOURCES.md).
